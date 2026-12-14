@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " W ",
+    "INW",
+    "II "
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "N": "minecraft:iron_nugget",
+    "W": "#minecraft:wool"
+  },
+  "result": {
+    "id": "cobblemon:soothe_bell",
+    "count": 1
+  }
+}

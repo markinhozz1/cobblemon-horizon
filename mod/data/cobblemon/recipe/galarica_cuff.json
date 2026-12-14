@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SNS",
+    "N N",
+    "SNS"
+  ],
+  "key": {
+    "N": "cobblemon:galarica_nuts",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "cobblemon:galarica_cuff",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:block/full_restore_4",
+  "textures": {
+    "particle": "cobblemon:block/decorative/max_potion",
+    "texture": "cobblemon:block/decorative/max_potion"
+  }
+}

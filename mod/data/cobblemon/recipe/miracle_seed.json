@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "SLS",
+    " S "
+  ],
+  "key": {
+    "L": "cobblemon:grass_gem",
+    "S": "minecraft:wheat_seeds"
+  },
+  "result": {
+    "id": "cobblemon:miracle_seed",
+    "count": 1
+  }
+}

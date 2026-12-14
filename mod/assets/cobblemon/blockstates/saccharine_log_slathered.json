@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/saccharine_log_slathered_0"
+    },
+    "facing=east": {
+      "model": "cobblemon:block/saccharine_log_slathered_0",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cobblemon:block/saccharine_log_slathered_0",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cobblemon:block/saccharine_log_slathered_0",
+      "y": 270
+    }
+  }
+}

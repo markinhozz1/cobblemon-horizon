@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "AEA",
+    " A "
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "E": "cobblemon:everstone"
+  },
+  "result": {
+    "id": "cobblemon:eviolite",
+    "count": 1
+  }
+}

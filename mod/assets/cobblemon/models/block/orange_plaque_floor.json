@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:block/plaque_floor",
+  "textures": {
+    "particle": "cobblemon:block/plaques/orange_plaque",
+    "texture": "cobblemon:block/plaques/orange_plaque"
+  }
+}

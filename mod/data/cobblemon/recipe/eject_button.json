@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IBI",
+    "YPY",
+    "IRI"
+  ],
+  "key": {
+    "B": "#minecraft:buttons",
+    "I": "minecraft:iron_ingot",
+    "P": "minecraft:piston",
+    "R": "minecraft:redstone",
+    "Y": "minecraft:gold_nugget"
+  },
+  "result": {
+    "id": "cobblemon:eject_button",
+    "count": 1
+  }
+}

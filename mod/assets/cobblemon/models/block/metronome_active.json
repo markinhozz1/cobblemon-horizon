@@ -1,0 +1,304 @@
+{
+  "display": {
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "translation": [
+        0,
+        1.5,
+        0
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "translation": [
+        0,
+        1.5,
+        0
+      ]
+    },
+    "fixed": {
+      "translation": [
+        0,
+        1.5,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        30,
+        -135,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    "head": {
+      "translation": [
+        0,
+        14.5,
+        0
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        45,
+        45,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        45,
+        45,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "texture": "#1",
+          "uv": [
+            8,
+            0,
+            4,
+            2
+          ]
+        },
+        "east": {
+          "rotation": 270,
+          "texture": "#1",
+          "uv": [
+            12,
+            0,
+            14,
+            2
+          ]
+        },
+        "north": {
+          "rotation": 270,
+          "texture": "#1",
+          "uv": [
+            12,
+            2,
+            14,
+            10
+          ]
+        },
+        "up": {
+          "texture": "#1",
+          "uv": [
+            4,
+            2,
+            0,
+            0
+          ]
+        },
+        "west": {
+          "rotation": 270,
+          "texture": "#1",
+          "uv": [
+            12,
+            10,
+            14,
+            12
+          ]
+        }
+      },
+      "from": [
+        4,
+        0,
+        6
+      ],
+      "name": "front",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          0,
+          8
+        ]
+      },
+      "to": [
+        12,
+        4,
+        8
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "texture": "#1",
+          "uv": [
+            16,
+            12,
+            12,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#1",
+          "uv": [
+            0,
+            3,
+            2,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#1",
+          "uv": [
+            2,
+            3,
+            6,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#1",
+          "uv": [
+            8,
+            3,
+            12,
+            16
+          ]
+        },
+        "up": {
+          "rotation": 270,
+          "texture": "#1",
+          "uv": [
+            16,
+            8,
+            14,
+            0
+          ]
+        },
+        "west": {
+          "texture": "#1",
+          "uv": [
+            6,
+            3,
+            8,
+            16
+          ]
+        }
+      },
+      "from": [
+        4,
+        0,
+        8
+      ],
+      "name": "back",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          0,
+          8
+        ]
+      },
+      "to": [
+        12,
+        13,
+        12
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#2",
+          "uv": [
+            0,
+            0,
+            11,
+            7
+          ]
+        },
+        "south": {
+          "texture": "#2",
+          "uv": [
+            11,
+            0,
+            0,
+            7
+          ]
+        }
+      },
+      "from": [
+        2.5,
+        4,
+        7.5
+      ],
+      "name": "ticker",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          3.5,
+          4,
+          7.5
+        ]
+      },
+      "to": [
+        13.5,
+        11,
+        7.5
+      ]
+    }
+  ],
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "1": "cobblemon:block/decorative/metronome",
+    "2": "cobblemon:block/decorative/metronome_ticker_ticking",
+    "particle": "cobblemon:block/decorative/metronome"
+  }
+}

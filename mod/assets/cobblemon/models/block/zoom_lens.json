@@ -1,0 +1,155 @@
+{
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "texture": "#0",
+          "uv": [
+            7,
+            9,
+            3,
+            6
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            10,
+            6,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            3,
+            3,
+            7,
+            6
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            10,
+            3,
+            14,
+            6
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            7,
+            3,
+            3,
+            0
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            7,
+            3,
+            10,
+            6
+          ]
+        }
+      },
+      "from": [
+        2,
+        0,
+        5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          3.5,
+          1.5,
+          5.25
+        ]
+      },
+      "to": [
+        6,
+        3,
+        8
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "texture": "#0",
+          "uv": [
+            11,
+            14,
+            9,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            7,
+            9,
+            9,
+            12
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            9,
+            9,
+            11,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            11,
+            9,
+            9,
+            7
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            11,
+            9,
+            13,
+            12
+          ]
+        }
+      },
+      "from": [
+        2,
+        0,
+        3
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          3.5,
+          1.5,
+          5.25
+        ]
+      },
+      "to": [
+        4,
+        3,
+        5
+      ]
+    }
+  ],
+  "textures": {
+    "0": "cobblemon:block/decorative/zoom_lens",
+    "particle": "cobblemon:block/decorative/zoom_lens"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "cobblemon:electric_gem"
+  },
+  "result": {
+    "id": "cobblemon:electric_gem_block",
+    "count": 1
+  }
+}

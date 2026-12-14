@@ -1,0 +1,517 @@
+{
+  "display": {
+    "head": {
+      "scale": [
+        1.6,
+        1.6,
+        1.6
+      ],
+      "translation": [
+        1,
+        19.25,
+        -0.75
+      ]
+    }
+  },
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "texture": "#0",
+          "uv": [
+            9,
+            10,
+            6,
+            12.5
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            12.5,
+            2.5,
+            14
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            2.5,
+            12.5,
+            5.5,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            8,
+            12.5,
+            11,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            5.5,
+            12.5,
+            2.5,
+            10
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            5.5,
+            12.5,
+            8,
+            14
+          ]
+        }
+      },
+      "from": [
+        4,
+        0,
+        5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          4,
+          0,
+          5.5
+        ]
+      },
+      "to": [
+        10,
+        3,
+        10
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#0",
+          "uv": [
+            8.5,
+            9,
+            5.5,
+            11.5
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            14.5,
+            2.5,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            2.5,
+            14.5,
+            5.5,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            8,
+            14.5,
+            11,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            5,
+            11.5,
+            2,
+            9
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            5.5,
+            14.5,
+            8,
+            16
+          ]
+        }
+      },
+      "from": [
+        5,
+        0,
+        7
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          5,
+          0,
+          7.5
+        ]
+      },
+      "to": [
+        11,
+        3,
+        12
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#0",
+          "uv": [
+            0,
+            0,
+            2,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            2,
+            0,
+            4,
+            4
+          ]
+        }
+      },
+      "from": [
+        5,
+        3,
+        7
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          7,
+          7,
+          7
+        ]
+      },
+      "shade": false,
+      "to": [
+        9,
+        11,
+        7
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#0",
+          "uv": [
+            4,
+            0,
+            6,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            6,
+            0,
+            8,
+            4
+          ]
+        }
+      },
+      "from": [
+        7,
+        3,
+        5
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          7,
+          7,
+          7
+        ]
+      },
+      "shade": false,
+      "to": [
+        7,
+        11,
+        9
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#0",
+          "uv": [
+            0,
+            4.5,
+            1,
+            6
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            1,
+            4.5,
+            2,
+            6
+          ]
+        }
+      },
+      "from": [
+        8,
+        3,
+        6
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          9,
+          5,
+          6
+        ]
+      },
+      "shade": false,
+      "to": [
+        10,
+        6,
+        6
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#0",
+          "uv": [
+            2,
+            4.5,
+            3,
+            6
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            3,
+            4.5,
+            4,
+            6
+          ]
+        }
+      },
+      "from": [
+        9,
+        3,
+        5
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          9,
+          5,
+          6
+        ]
+      },
+      "shade": false,
+      "to": [
+        9,
+        6,
+        7
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#0",
+          "uv": [
+            8.5,
+            4.5,
+            10.5,
+            6.5
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            10.5,
+            4.5,
+            12.5,
+            6.5
+          ]
+        }
+      },
+      "from": [
+        8.5,
+        3,
+        8.5
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8.5,
+          5,
+          10.5
+        ]
+      },
+      "shade": false,
+      "to": [
+        8.5,
+        7,
+        12.5
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#0",
+          "uv": [
+            4.5,
+            4.5,
+            6.5,
+            6.5
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            6.5,
+            4.5,
+            8.5,
+            6.5
+          ]
+        }
+      },
+      "from": [
+        6.5,
+        3,
+        10.5
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8.5,
+          5,
+          10.5
+        ]
+      },
+      "shade": false,
+      "to": [
+        10.5,
+        7,
+        10.5
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#0",
+          "uv": [
+            0,
+            7,
+            1.5,
+            9
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            1.5,
+            7,
+            3,
+            9
+          ]
+        }
+      },
+      "from": [
+        4.5,
+        3,
+        9.5
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          5.5,
+          5,
+          9.5
+        ]
+      },
+      "shade": false,
+      "to": [
+        7.5,
+        7,
+        9.5
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#0",
+          "uv": [
+            3,
+            7,
+            5,
+            9
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            5,
+            7,
+            7,
+            9
+          ]
+        }
+      },
+      "from": [
+        5.5,
+        3,
+        7.5
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          5.5,
+          5,
+          9.5
+        ]
+      },
+      "shade": false,
+      "to": [
+        5.5,
+        7,
+        11.5
+      ]
+    }
+  ],
+  "gui_light": "front",
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "0": "cobblemon:block/decorative/never_melt_ice",
+    "particle": "cobblemon:block/decorative/never_melt_ice"
+  }
+}

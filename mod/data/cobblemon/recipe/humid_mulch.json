@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:mud",
+    "cobblemon:mulch_base"
+  ],
+  "result": {
+    "id": "cobblemon:humid_mulch",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/wistensu_root_side_end"
+    },
+    "facing=east": {
+      "model": "cobblemon:block/wistensu_root_side_end",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cobblemon:block/wistensu_root_side_end",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cobblemon:block/wistensu_root_side_end",
+      "y": 270
+    }
+  }
+}

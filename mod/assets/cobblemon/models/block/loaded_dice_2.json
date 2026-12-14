@@ -1,0 +1,166 @@
+{
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "texture": "#0",
+          "uv": [
+            9,
+            0,
+            6,
+            3
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            3,
+            3,
+            6
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            3,
+            3,
+            6,
+            6
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            9,
+            3,
+            12,
+            6
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            6,
+            3,
+            3,
+            0
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            6,
+            3,
+            9,
+            6
+          ]
+        }
+      },
+      "from": [
+        2,
+        0,
+        11
+      ],
+      "name": "1",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          2,
+          0,
+          11
+        ]
+      },
+      "to": [
+        5,
+        3,
+        14
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "texture": "#0",
+          "uv": [
+            9,
+            10,
+            6,
+            13
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            13,
+            3,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            3,
+            13,
+            6,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            9,
+            13,
+            12,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            6,
+            13,
+            3,
+            10
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            6,
+            13,
+            9,
+            16
+          ]
+        }
+      },
+      "from": [
+        6,
+        0,
+        10
+      ],
+      "name": "2",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          6,
+          0,
+          10
+        ]
+      },
+      "to": [
+        9,
+        3,
+        13
+      ]
+    }
+  ],
+  "textures": {
+    "0": "cobblemon:block/decorative/loaded_dice",
+    "particle": "cobblemon:item/held_items/loaded_dice"
+  }
+}

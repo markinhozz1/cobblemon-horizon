@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "cobblemon:sky_tumblestone_bricks"
+  },
+  "result": {
+    "id": "cobblemon:sky_tumblestone_brick_stairs",
+    "count": 4
+  }
+}

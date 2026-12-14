@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/masterpiece_teacup"
+    },
+    "facing=east": {
+      "model": "cobblemon:block/masterpiece_teacup",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cobblemon:block/masterpiece_teacup",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cobblemon:block/masterpiece_teacup",
+      "y": 270
+    }
+  }
+}

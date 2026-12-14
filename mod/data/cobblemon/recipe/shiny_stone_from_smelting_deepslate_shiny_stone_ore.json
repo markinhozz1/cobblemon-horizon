@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "cobblemon:deepslate_shiny_stone_ore",
+  "result": {
+    "id": "cobblemon:shiny_stone",
+    "count": 1
+  },
+  "experience": 0.2,
+  "cookingtime": 200
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "cobblemon:fire_stone"
+  },
+  "result": {
+    "id": "cobblemon:fire_stone_block",
+    "count": 1
+  }
+}

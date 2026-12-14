@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/pauvillea_wall"
+    },
+    "facing=east": {
+      "model": "cobblemon:block/pauvillea_wall",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cobblemon:block/pauvillea_wall",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cobblemon:block/pauvillea_wall",
+      "y": 270
+    }
+  }
+}

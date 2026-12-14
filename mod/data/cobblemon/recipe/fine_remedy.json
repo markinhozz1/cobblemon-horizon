@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cobblemon:remedy",
+    "cobblemon:galarica_nuts"
+  ],
+  "result": {
+    "id": "cobblemon:fine_remedy",
+    "count": 1
+  }
+}

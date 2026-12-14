@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bone_meal",
+    "cobblemon:mulch_base"
+  ],
+  "result": {
+    "id": "cobblemon:growth_mulch",
+    "count": 1
+  }
+}

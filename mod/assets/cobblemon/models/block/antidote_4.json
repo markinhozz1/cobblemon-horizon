@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:block/full_heal_4",
+  "textures": {
+    "particle": "cobblemon:block/decorative/antidote",
+    "texture": "cobblemon:block/decorative/antidote"
+  }
+}

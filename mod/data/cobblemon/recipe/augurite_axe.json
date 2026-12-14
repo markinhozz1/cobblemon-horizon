@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A",
+    " S",
+    " S"
+  ],
+  "key": {
+    "A": "cobblemon:black_augurite",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "minecraft:stone_axe",
+    "count": 1
+  }
+}

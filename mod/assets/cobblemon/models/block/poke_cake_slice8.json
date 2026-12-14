@@ -1,0 +1,227 @@
+{
+  "display": {
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "fixed": {
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "ground": {
+      "scale": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "scale": [
+        0.625,
+        0.625,
+        0.625
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "texture": "#bottom",
+          "tintindex": 0,
+          "uv": [
+            5,
+            5,
+            11,
+            11
+          ]
+        },
+        "east": {
+          "texture": "#inside",
+          "tintindex": 0,
+          "uv": [
+            5,
+            9,
+            11,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#inside",
+          "tintindex": 0,
+          "uv": [
+            5,
+            9,
+            11,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#inside",
+          "tintindex": 0,
+          "uv": [
+            5,
+            9,
+            11,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#top",
+          "uv": [
+            5,
+            5,
+            11,
+            11
+          ]
+        },
+        "west": {
+          "texture": "#inside",
+          "tintindex": 0,
+          "uv": [
+            5,
+            9,
+            11,
+            16
+          ]
+        }
+      },
+      "from": [
+        5,
+        0,
+        5
+      ],
+      "to": [
+        11,
+        7,
+        11
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#inside_overlay",
+          "uv": [
+            5,
+            9,
+            11,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#inside_overlay",
+          "uv": [
+            5,
+            9,
+            11,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#inside_overlay",
+          "uv": [
+            5,
+            9,
+            11,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#inside_overlay",
+          "uv": [
+            5,
+            9,
+            11,
+            16
+          ]
+        }
+      },
+      "from": [
+        5,
+        0,
+        5
+      ],
+      "to": [
+        11,
+        7,
+        11
+      ]
+    }
+  ],
+  "textures": {
+    "bottom": "cobblemon:block/food/poke_snack_bottom",
+    "inside": "cobblemon:block/food/poke_snack_inside",
+    "inside_overlay": "cobblemon:block/food/poke_snack_inside_overlay",
+    "particle": "cobblemon:block/food/poke_snack_particle",
+    "side_overlay": "cobblemon:block/food/poke_snack_side_overlay",
+    "top": "cobblemon:block/food/poke_snack_top_overlay"
+  }
+}

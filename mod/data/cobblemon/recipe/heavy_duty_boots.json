@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "O O",
+    "OBO",
+    "I I"
+  ],
+  "key": {
+    "B": "minecraft:leather_boots",
+    "I": "minecraft:iron_ingot",
+    "O": "minecraft:obsidian"
+  },
+  "result": {
+    "id": "cobblemon:heavy_duty_boots",
+    "count": 1
+  }
+}

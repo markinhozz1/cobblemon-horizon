@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#S#",
+    "#C#",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:gold_ingot",
+    "C": "minecraft:prismarine_shard",
+    "S": "cobblemon:pokerod_smithing_template"
+  },
+  "result": {
+    "id": "cobblemon:pokerod_smithing_template",
+    "count": 2
+  }
+}

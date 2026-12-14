@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:black_apricorn",
+    "c": "minecraft:gold_ingot",
+    "l": "cobblemon:white_apricorn",
+    "r": "cobblemon:white_apricorn",
+    "t": "cobblemon:red_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:timer_ball",
+    "count": 4
+  }
+}

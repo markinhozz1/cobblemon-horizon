@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TS",
+    "MH",
+    "B "
+  ],
+  "key": {
+    "B": "minecraft:bucket",
+    "H": "minecraft:rabbit_hide",
+    "M": "minecraft:bone_meal",
+    "S": "minecraft:string",
+    "T": "minecraft:iron_trapdoor"
+  },
+  "result": {
+    "id": "cobblemon:terrain_extender",
+    "count": 1
+  }
+}

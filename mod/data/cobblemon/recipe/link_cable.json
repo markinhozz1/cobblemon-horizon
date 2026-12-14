@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  Q",
+    "CPC",
+    "Q  "
+  ],
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "P": "minecraft:ender_pearl",
+    "Q": "minecraft:quartz"
+  },
+  "result": {
+    "id": "cobblemon:link_cable",
+    "count": 1
+  }
+}

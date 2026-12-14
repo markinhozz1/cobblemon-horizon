@@ -1,0 +1,168 @@
+{
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "texture": "#0",
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ]
+        },
+        "east": {
+          "rotation": 90,
+          "texture": "#0",
+          "uv": [
+            12,
+            6,
+            13,
+            14
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            5,
+            4,
+            13,
+            5
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            5,
+            4,
+            13,
+            5
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ]
+        },
+        "west": {
+          "rotation": 90,
+          "texture": "#0",
+          "uv": [
+            12,
+            6,
+            13,
+            14
+          ]
+        }
+      },
+      "from": [
+        3.99,
+        -1.01,
+        3.99
+      ],
+      "name": "soil1",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          -1,
+          -1,
+          -1
+        ]
+      },
+      "to": [
+        12.01,
+        0.01,
+        12.01
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#0",
+          "uv": [
+            5,
+            5,
+            11,
+            11
+          ]
+        },
+        "east": {
+          "rotation": 90,
+          "texture": "#0",
+          "uv": [
+            7,
+            5,
+            8,
+            11
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            5,
+            14,
+            11,
+            15
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            5,
+            14,
+            11,
+            15
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            5,
+            5,
+            11,
+            11
+          ]
+        },
+        "west": {
+          "rotation": 90,
+          "texture": "#0",
+          "uv": [
+            7,
+            5,
+            8,
+            11
+          ]
+        }
+      },
+      "from": [
+        5,
+        0,
+        5
+      ],
+      "name": "soil2",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          -1,
+          0,
+          -1
+        ]
+      },
+      "to": [
+        11,
+        1,
+        11
+      ]
+    }
+  ],
+  "textures": {
+    "0": "block/farmland_moist",
+    "particle": "block/farmland_moist"
+  }
+}

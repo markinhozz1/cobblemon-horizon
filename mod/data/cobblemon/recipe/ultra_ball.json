@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:black_apricorn",
+    "c": "minecraft:gold_ingot",
+    "l": "cobblemon:yellow_apricorn",
+    "r": "cobblemon:yellow_apricorn",
+    "t": "cobblemon:black_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:ultra_ball",
+    "count": 4
+  }
+}

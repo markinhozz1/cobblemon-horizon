@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "cobblemon:flying_gem"
+  },
+  "result": {
+    "id": "cobblemon:flying_gem_block",
+    "count": 1
+  }
+}

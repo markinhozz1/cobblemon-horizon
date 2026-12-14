@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:block/campfire_pot",
+  "textures": {
+    "particle": "cobblemon:block/campfire_pot/campfire_pot_green",
+    "pot": "cobblemon:block/campfire_pot/campfire_pot_green"
+  }
+}

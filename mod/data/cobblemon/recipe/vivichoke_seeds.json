@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cobblemon:vivichoke"
+  ],
+  "result": {
+    "id": "cobblemon:vivichoke_seeds",
+    "count": 1
+  }
+}

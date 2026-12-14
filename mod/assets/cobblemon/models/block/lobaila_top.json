@@ -1,0 +1,96 @@
+{
+  "ambientocclusion": false,
+  "elements": [
+    {
+      "faces": {
+        "north": {
+          "texture": "#flower",
+          "uv": [
+            0,
+            0,
+            15,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#flower",
+          "uv": [
+            0,
+            0,
+            15,
+            16
+          ]
+        }
+      },
+      "from": [
+        0.5,
+        0,
+        8
+      ],
+      "name": "flower_nsf",
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "shade": false,
+      "to": [
+        15.5,
+        16,
+        8
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#flower",
+          "uv": [
+            0,
+            0,
+            15,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#flower",
+          "uv": [
+            0,
+            0,
+            15,
+            16
+          ]
+        }
+      },
+      "from": [
+        8,
+        0,
+        0.5
+      ],
+      "name": "flower_ewf",
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "shade": false,
+      "to": [
+        8,
+        16,
+        15.5
+      ]
+    }
+  ],
+  "format_version": "1.9.0",
+  "textures": {
+    "flower": "cobblemon:block/flowers/lobaila_top",
+    "particle": "#flower"
+  }
+}

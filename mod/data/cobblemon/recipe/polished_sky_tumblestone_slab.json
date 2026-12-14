@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "cobblemon:polished_sky_tumblestone"
+  },
+  "result": {
+    "id": "cobblemon:polished_sky_tumblestone_slab",
+    "count": 6
+  }
+}

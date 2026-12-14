@@ -1,0 +1,23 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/magnet",
+      "x": 180,
+      "y": 180
+    },
+    "facing=east": {
+      "model": "cobblemon:block/magnet",
+      "x": 180,
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cobblemon:block/magnet",
+      "x": 180
+    },
+    "facing=west": {
+      "model": "cobblemon:block/magnet",
+      "x": 180,
+      "y": 90
+    }
+  }
+}

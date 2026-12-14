@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GEG",
+    "EDE",
+    "GEG"
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "E": "minecraft:echo_shard",
+    "G": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "cobblemon:beast_ball",
+    "count": 8
+  }
+}

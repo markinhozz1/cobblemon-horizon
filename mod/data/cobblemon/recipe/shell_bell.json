@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:nautilus_shell",
+    "minecraft:prismarine_crystals",
+    "minecraft:iron_ingot"
+  ],
+  "result": {
+    "id": "cobblemon:shell_bell",
+    "count": 1
+  }
+}

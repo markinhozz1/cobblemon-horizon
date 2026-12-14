@@ -1,0 +1,806 @@
+{
+  "display": {
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        -135,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        30,
+        -135,
+        0
+      ],
+      "translation": [
+        0,
+        4,
+        0
+      ]
+    },
+    "head": {
+      "translation": [
+        0,
+        14.5,
+        0
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ],
+      "translation": [
+        0,
+        2.5,
+        1
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ],
+      "translation": [
+        0,
+        2.5,
+        1
+      ]
+    }
+  },
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "texture": "#0",
+          "uv": [
+            2,
+            1,
+            1,
+            2
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            6,
+            0,
+            7,
+            2
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            7,
+            0,
+            8,
+            2
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            9,
+            0,
+            10,
+            2
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            1,
+            2,
+            0,
+            1
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            8,
+            0,
+            9,
+            2
+          ]
+        }
+      },
+      "from": [
+        4,
+        0,
+        4
+      ],
+      "name": "drip_nw",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          4,
+          0,
+          4
+        ]
+      },
+      "to": [
+        6,
+        4,
+        6
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#0",
+          "uv": [
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            10,
+            2,
+            11,
+            4
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            11,
+            2,
+            12,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            9,
+            2,
+            10,
+            4
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            2,
+            1,
+            1,
+            0
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            8,
+            2,
+            9,
+            4
+          ]
+        }
+      },
+      "from": [
+        6,
+        4,
+        6
+      ],
+      "name": "drip_nw_int",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          4,
+          0,
+          4
+        ]
+      },
+      "to": [
+        4,
+        0.025,
+        4
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "texture": "#0",
+          "uv": [
+            16,
+            6.5,
+            15,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            11,
+            4,
+            12.5,
+            6.5
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            12.5,
+            4,
+            13.5,
+            6.5
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            15,
+            4,
+            16,
+            6.5
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            15,
+            8,
+            14,
+            6.5
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            13.5,
+            4,
+            15,
+            6.5
+          ]
+        }
+      },
+      "from": [
+        10,
+        0,
+        4
+      ],
+      "name": "drip_ne",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          10,
+          0,
+          4
+        ]
+      },
+      "to": [
+        12,
+        5,
+        7
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#0",
+          "uv": [
+            13,
+            8,
+            12,
+            9.5
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            13.5,
+            9.5,
+            15,
+            12
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            15,
+            9.5,
+            16,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            12.5,
+            9.5,
+            13.5,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            14,
+            9.5,
+            13,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            11,
+            9.5,
+            12.5,
+            12
+          ]
+        }
+      },
+      "from": [
+        12,
+        5,
+        7
+      ],
+      "name": "drip_ne_int",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          10,
+          0,
+          4
+        ]
+      },
+      "to": [
+        10,
+        0.025,
+        4
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "texture": "#0",
+          "uv": [
+            16,
+            1.5,
+            14,
+            2.5
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            10,
+            0,
+            11,
+            1.5
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            11,
+            0,
+            13,
+            1.5
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            14,
+            0,
+            16,
+            1.5
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            14,
+            2.5,
+            12,
+            1.5
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            13,
+            0,
+            14,
+            1.5
+          ]
+        }
+      },
+      "from": [
+        6,
+        0,
+        10
+      ],
+      "name": "drip_s",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7,
+          0,
+          10
+        ]
+      },
+      "to": [
+        10,
+        3,
+        12
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#0",
+          "uv": [
+            2.5,
+            10,
+            0.5,
+            11
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            13,
+            14,
+            14,
+            15.5
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            14,
+            14,
+            16,
+            15.5
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            14,
+            12.5,
+            16,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            2.5,
+            12,
+            0.5,
+            11
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            13,
+            12.5,
+            14,
+            14
+          ]
+        }
+      },
+      "from": [
+        10,
+        3,
+        12
+      ],
+      "name": "drip_s_int",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7,
+          0,
+          10
+        ]
+      },
+      "to": [
+        6,
+        0.025,
+        10
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#0",
+          "uv": [
+            9,
+            4,
+            6,
+            7
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            7,
+            3,
+            9.5
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            3,
+            7,
+            6,
+            9.5
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            9,
+            7,
+            12,
+            9.5
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            6,
+            7,
+            3,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            6,
+            7,
+            9,
+            9.5
+          ]
+        }
+      },
+      "from": [
+        5,
+        1,
+        5
+      ],
+      "name": "damp",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          5,
+          1,
+          5
+        ]
+      },
+      "to": [
+        11,
+        6,
+        11
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#0",
+          "uv": [
+            6,
+            9.5,
+            3,
+            12.5
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            6,
+            12.5,
+            9,
+            15
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            9,
+            12.5,
+            12,
+            15
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            3,
+            12.5,
+            6,
+            15
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            9,
+            12.5,
+            6,
+            9.5
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            0,
+            12.5,
+            3,
+            15
+          ]
+        }
+      },
+      "from": [
+        11,
+        6,
+        11
+      ],
+      "name": "damp_int",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          5,
+          1,
+          5
+        ]
+      },
+      "to": [
+        5,
+        1,
+        5
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#0",
+          "uv": [
+            6,
+            0,
+            4,
+            2
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            2,
+            2,
+            4
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            2,
+            2,
+            4,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            6,
+            2,
+            8,
+            4
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            4,
+            2,
+            2,
+            0
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            4,
+            2,
+            6,
+            4
+          ]
+        }
+      },
+      "from": [
+        6,
+        1.5,
+        6
+      ],
+      "name": "rock",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          6,
+          1.5,
+          6
+        ]
+      },
+      "to": [
+        10,
+        5.5,
+        10
+      ]
+    }
+  ],
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "0": "cobblemon:block/decorative/damp_rock",
+    "particle": "cobblemon:item/held_items/damp_rock"
+  }
+}

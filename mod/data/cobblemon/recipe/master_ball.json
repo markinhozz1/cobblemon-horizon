@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "minecraft:shulker_shell",
+    "c": "minecraft:nether_star",
+    "l": "minecraft:netherite_ingot",
+    "r": "minecraft:netherite_ingot",
+    "t": "minecraft:shulker_shell"
+  },
+  "result": {
+    "id": "cobblemon:master_ball",
+    "count": 1
+  }
+}

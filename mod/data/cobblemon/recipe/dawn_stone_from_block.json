@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cobblemon:dawn_stone_block"
+  ],
+  "result": {
+    "id": "cobblemon:dawn_stone",
+    "count": 9
+  }
+}

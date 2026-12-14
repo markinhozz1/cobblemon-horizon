@@ -1,0 +1,188 @@
+{
+  "ambientocclusion": false,
+  "elements": [
+    {
+      "faces": {
+        "north": {
+          "texture": "#0",
+          "uv": [
+            0,
+            0,
+            8,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            8,
+            0,
+            0,
+            4
+          ]
+        }
+      },
+      "from": [
+        0,
+        8,
+        16
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "x",
+        "origin": [
+          8,
+          16,
+          16
+        ],
+        "rescale": true
+      },
+      "shade": false,
+      "to": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#0",
+          "uv": [
+            8,
+            4,
+            16,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            16,
+            4,
+            8,
+            8
+          ]
+        }
+      },
+      "from": [
+        0,
+        4,
+        16
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "x",
+        "origin": [
+          8,
+          12,
+          16
+        ],
+        "rescale": true
+      },
+      "shade": false,
+      "to": [
+        16,
+        12,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#0",
+          "uv": [
+            8,
+            0,
+            16,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            16,
+            0,
+            8,
+            4
+          ]
+        }
+      },
+      "from": [
+        0,
+        0,
+        16
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "x",
+        "origin": [
+          8,
+          8,
+          16
+        ],
+        "rescale": true
+      },
+      "shade": false,
+      "to": [
+        16,
+        8,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "cullface": "down",
+          "texture": "#0",
+          "uv": [
+            0,
+            4,
+            8,
+            8
+          ]
+        },
+        "south": {
+          "cullface": "down",
+          "texture": "#0",
+          "uv": [
+            8,
+            4,
+            0,
+            8
+          ]
+        }
+      },
+      "from": [
+        0,
+        -4,
+        16
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "x",
+        "origin": [
+          8,
+          4,
+          16
+        ],
+        "rescale": true
+      },
+      "shade": false,
+      "to": [
+        16,
+        4,
+        16
+      ]
+    }
+  ],
+  "format_version": "1.9.0",
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "0": "cobblemon:block/flowers/pauvillea_wall",
+    "particle": "cobblemon:block/flowers/pauvillea_hanging_sides"
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "display": {
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        135,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        135,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "fixed": {
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "ground": {
+      "scale": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        30,
+        -135,
+        0
+      ],
+      "scale": [
+        0.625,
+        0.625,
+        0.625
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        135,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "texture": "#0",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "cullface": "east",
+          "texture": "#1",
+          "uv": [
+            0,
+            12,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "cullface": "north",
+          "texture": "#1",
+          "uv": [
+            0,
+            12,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "cullface": "south",
+          "texture": "#1",
+          "uv": [
+            0,
+            12,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#3",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "cullface": "west",
+          "texture": "#1",
+          "uv": [
+            0,
+            12,
+            16,
+            16
+          ]
+        }
+      },
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "name": "base",
+      "to": [
+        16,
+        4,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "cullface": "east",
+          "texture": "#1",
+          "uv": [
+            0,
+            0,
+            16,
+            12
+          ]
+        },
+        "north": {
+          "cullface": "north",
+          "texture": "#1",
+          "uv": [
+            0,
+            0,
+            16,
+            12
+          ]
+        },
+        "south": {
+          "cullface": "south",
+          "texture": "#1",
+          "uv": [
+            0,
+            0,
+            16,
+            12
+          ]
+        },
+        "up": {
+          "cullface": "up",
+          "texture": "#2",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "cullface": "west",
+          "texture": "#1",
+          "uv": [
+            0,
+            0,
+            16,
+            12
+          ]
+        }
+      },
+      "from": [
+        0,
+        4,
+        0
+      ],
+      "name": "glass",
+      "to": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "cullface": "up",
+          "texture": "#2",
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ]
+        },
+        "east": {
+          "cullface": "west",
+          "texture": "#1",
+          "uv": [
+            0,
+            12,
+            16,
+            0
+          ]
+        },
+        "north": {
+          "cullface": "south",
+          "texture": "#1",
+          "uv": [
+            0,
+            12,
+            16,
+            0
+          ]
+        },
+        "south": {
+          "cullface": "north",
+          "texture": "#1",
+          "uv": [
+            0,
+            12,
+            16,
+            0
+          ]
+        },
+        "west": {
+          "cullface": "east",
+          "texture": "#1",
+          "uv": [
+            0,
+            12,
+            16,
+            0
+          ]
+        }
+      },
+      "from": [
+        15.975,
+        15.975,
+        15.975
+      ],
+      "name": "glass_int",
+      "to": [
+        0.025,
+        4,
+        0.025
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "rotation": 270,
+          "texture": "#4",
+          "uv": [
+            0,
+            1,
+            1,
+            13
+          ]
+        },
+        "north": {
+          "texture": "#4",
+          "uv": [
+            1,
+            13,
+            13,
+            14
+          ]
+        },
+        "south": {
+          "rotation": 180,
+          "texture": "#4",
+          "uv": [
+            1,
+            0,
+            13,
+            1
+          ]
+        },
+        "up": {
+          "texture": "#4",
+          "uv": [
+            13,
+            13,
+            1,
+            1
+          ]
+        },
+        "west": {
+          "rotation": 90,
+          "texture": "#4",
+          "uv": [
+            13,
+            1,
+            14,
+            13
+          ]
+        }
+      },
+      "from": [
+        2,
+        4,
+        2
+      ],
+      "name": "cushion",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          4,
+          2
+        ]
+      },
+      "to": [
+        14,
+        5,
+        14
+      ]
+    }
+  ],
+  "format_version": "1.9.0",
+  "textures": {
+    "0": "cobblemon:block/functional/display_case_bottom",
+    "1": "cobblemon:block/functional/display_case_side",
+    "2": "cobblemon:block/functional/display_case_top",
+    "3": "cobblemon:block/functional/display_case_internal",
+    "4": "cobblemon:block/functional/display_case_pillow",
+    "particle": "cobblemon:block/functional/display_case_bottom"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "gui_light": "side",
+  "parent": "minecraft:builtin/entity",
+  "textures": {
+    "particle": "cobblemon:item/poke_balls/cherish_ball"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/electirizer"
+    },
+    "facing=east": {
+      "model": "cobblemon:block/electirizer",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cobblemon:block/electirizer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cobblemon:block/electirizer",
+      "y": 270
+    }
+  }
+}

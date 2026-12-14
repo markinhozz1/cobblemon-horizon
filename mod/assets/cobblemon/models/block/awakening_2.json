@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:block/full_heal_2",
+  "textures": {
+    "particle": "cobblemon:block/decorative/awakening",
+    "texture": "cobblemon:block/decorative/awakening"
+  }
+}

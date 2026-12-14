@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ggg",
+    "sws"
+  ],
+  "key": {
+    "g": "minecraft:glass",
+    "s": "minecraft:smooth_stone_slab",
+    "w": "#minecraft:wool"
+  },
+  "result": {
+    "id": "cobblemon:display_case",
+    "count": 1
+  }
+}

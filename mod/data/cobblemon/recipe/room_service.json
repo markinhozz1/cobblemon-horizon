@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "WWW",
+    "WMW"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "M": "minecraft:minecart",
+    "W": "#minecraft:wool"
+  },
+  "result": {
+    "id": "cobblemon:room_service",
+    "count": 1
+  }
+}

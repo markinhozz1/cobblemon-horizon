@@ -1,0 +1,23 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/type_gems/type_gem_bud_small_grass",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "cobblemon:block/type_gems/type_gem_bud_small_grass",
+      "x": 90,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cobblemon:block/type_gems/type_gem_bud_small_grass",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cobblemon:block/type_gems/type_gem_bud_small_grass",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

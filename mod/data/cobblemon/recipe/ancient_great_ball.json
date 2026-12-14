@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:blue_apricorn",
+    "c": "minecraft:iron_ingot",
+    "l": "cobblemon:tumblestone",
+    "r": "cobblemon:tumblestone",
+    "t": "cobblemon:red_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:ancient_great_ball",
+    "count": 4
+  }
+}

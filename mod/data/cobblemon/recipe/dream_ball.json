@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:blue_apricorn",
+    "c": "minecraft:diamond",
+    "l": "cobblemon:pink_apricorn",
+    "r": "cobblemon:pink_apricorn",
+    "t": "cobblemon:red_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:dream_ball",
+    "count": 4
+  }
+}

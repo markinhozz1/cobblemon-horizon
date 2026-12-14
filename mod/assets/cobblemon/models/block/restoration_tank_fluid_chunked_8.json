@@ -1,0 +1,72 @@
+{
+  "elements": [
+    {
+      "faces": {
+        "east": {
+          "texture": "#2",
+          "uv": [
+            0,
+            0,
+            6.5,
+            12.5
+          ]
+        },
+        "north": {
+          "texture": "#2",
+          "uv": [
+            0,
+            0,
+            6.5,
+            12.5
+          ]
+        },
+        "south": {
+          "texture": "#2",
+          "uv": [
+            0,
+            0,
+            6.5,
+            12.5
+          ]
+        },
+        "up": {
+          "texture": "#2",
+          "uv": [
+            9.5,
+            0,
+            16,
+            6.5
+          ]
+        },
+        "west": {
+          "texture": "#2",
+          "uv": [
+            0,
+            0,
+            6.5,
+            12.5
+          ]
+        }
+      },
+      "from": [
+        1.5,
+        3,
+        1.5
+      ],
+      "name": "8",
+      "to": [
+        14.5,
+        28,
+        14.5
+      ]
+    }
+  ],
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "2": "cobblemon:block/functional/restoration_tank_fluid_base",
+    "particle": "cobblemon:block/functional/restoration_tank_particle"
+  }
+}

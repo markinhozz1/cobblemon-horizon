@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:item/wearable/cleanse_tag",
+  "textures": {
+    "particle": "cobblemon:block/decorative/spell_tag",
+    "texture": "cobblemon:block/decorative/spell_tag"
+  }
+}

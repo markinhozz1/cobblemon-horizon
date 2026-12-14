@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " RR",
+    "SGR",
+    "SS "
+  ],
+  "key": {
+    "G": "cobblemon:ground_gem",
+    "R": "minecraft:rabbit_hide",
+    "S": "minecraft:sand"
+  },
+  "result": {
+    "id": "cobblemon:soft_sand",
+    "count": 1
+  }
+}

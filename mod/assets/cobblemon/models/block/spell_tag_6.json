@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:block/cleanse_tag_6",
+  "textures": {
+    "particle": "cobblemon:block/decorative/spell_tag",
+    "texture": "cobblemon:block/decorative/spell_tag"
+  }
+}

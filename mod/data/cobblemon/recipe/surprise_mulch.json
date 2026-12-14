@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:glistering_melon_slice",
+    "cobblemon:mulch_base"
+  ],
+  "result": {
+    "id": "cobblemon:surprise_mulch",
+    "count": 1
+  }
+}

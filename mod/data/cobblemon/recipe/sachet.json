@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S S",
+    "HPH",
+    "AHA"
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "H": "minecraft:rabbit_hide",
+    "P": "minecraft:pink_petals",
+    "S": "minecraft:string"
+  },
+  "result": {
+    "id": "cobblemon:sachet",
+    "count": 1
+  }
+}

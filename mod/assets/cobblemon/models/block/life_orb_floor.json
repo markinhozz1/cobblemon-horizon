@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:block/orb_floor",
+  "textures": {
+    "particle": "cobblemon:item/held_items/life_orb",
+    "texture": "cobblemon:block/decorative/orb_life"
+  }
+}

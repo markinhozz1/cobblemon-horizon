@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cobblemon:item/food/ponigiri/ponigiri_filling",
+    "layer1": "cobblemon:item/food/ponigiri/ponigiri_base",
+    "particle": "#layer1"
+  }
+}

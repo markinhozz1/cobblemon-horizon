@@ -1,0 +1,399 @@
+{
+  "display": {
+    "ground": {
+      "translation": [
+        0,
+        5.5,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        45,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.75,
+        0
+      ]
+    },
+    "head": {
+      "translation": [
+        0,
+        15,
+        0
+      ]
+    },
+    "thirdperson_righthand": {
+      "translation": [
+        0,
+        4,
+        1
+      ]
+    }
+  },
+  "elements": [
+    {
+      "faces": {
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            0,
+            8,
+            15
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            8,
+            0,
+            0,
+            15
+          ]
+        }
+      },
+      "from": [
+        8,
+        1,
+        4
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          16,
+          8
+        ]
+      },
+      "to": [
+        8,
+        16,
+        12
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "rotation": 90,
+          "texture": "#0",
+          "uv": [
+            16,
+            24,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            16,
+            16,
+            16,
+            22
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            1,
+            7,
+            8,
+            15
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            8,
+            7,
+            1,
+            15
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            16,
+            16,
+            16,
+            22
+          ]
+        }
+      },
+      "from": [
+        4,
+        8,
+        8
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          16,
+          8
+        ]
+      },
+      "to": [
+        11,
+        16,
+        8
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#0",
+          "uv": [
+            12,
+            7,
+            16,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            16,
+            7,
+            12,
+            12
+          ]
+        }
+      },
+      "from": [
+        11,
+        11,
+        12
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          16,
+          8
+        ]
+      },
+      "to": [
+        11,
+        16,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#0",
+          "uv": [
+            8,
+            0,
+            12,
+            7
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            12,
+            0,
+            8,
+            7
+          ]
+        }
+      },
+      "from": [
+        9,
+        9,
+        14
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          16,
+          8
+        ]
+      },
+      "to": [
+        13,
+        16,
+        14
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#0",
+          "uv": [
+            8,
+            7,
+            12,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            12,
+            7,
+            8,
+            12
+          ]
+        }
+      },
+      "from": [
+        2,
+        11,
+        4
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          16,
+          8
+        ]
+      },
+      "to": [
+        2,
+        16,
+        8
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#0",
+          "uv": [
+            16,
+            0,
+            12,
+            7
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            12,
+            0,
+            16,
+            7
+          ]
+        }
+      },
+      "from": [
+        0,
+        9,
+        6
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          16,
+          8
+        ]
+      },
+      "to": [
+        4,
+        16,
+        6
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#0",
+          "uv": [
+            15,
+            13,
+            12,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            12,
+            13,
+            15,
+            16
+          ]
+        }
+      },
+      "from": [
+        12,
+        13,
+        3
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          16,
+          8
+        ]
+      },
+      "to": [
+        15,
+        16,
+        3
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#0",
+          "uv": [
+            12,
+            12,
+            9,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            9,
+            12,
+            12,
+            16
+          ]
+        }
+      },
+      "from": [
+        13,
+        12,
+        2
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          16,
+          8
+        ]
+      },
+      "to": [
+        13,
+        16,
+        5
+      ]
+    }
+  ],
+  "textures": {
+    "0": "cobblemon:block/crops/energy_root",
+    "particle": "cobblemon:block/crops/energy_root"
+  }
+}

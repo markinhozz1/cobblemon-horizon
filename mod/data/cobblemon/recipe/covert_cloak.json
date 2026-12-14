@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " W ",
+    "WPW",
+    "WGW"
+  ],
+  "key": {
+    "G": "minecraft:golden_carrot",
+    "P": "minecraft:phantom_membrane",
+    "W": "#minecraft:wool"
+  },
+  "result": {
+    "id": "cobblemon:covert_cloak",
+    "count": 1
+  }
+}

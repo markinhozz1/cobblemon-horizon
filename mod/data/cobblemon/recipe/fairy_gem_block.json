@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "cobblemon:fairy_gem"
+  },
+  "result": {
+    "id": "cobblemon:fairy_gem_block",
+    "count": 1
+  }
+}

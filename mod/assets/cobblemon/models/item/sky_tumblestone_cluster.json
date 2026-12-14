@@ -1,0 +1,15 @@
+{
+  "display": {
+    "head": {
+      "translation": [
+        0,
+        14,
+        -5
+      ]
+    }
+  },
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cobblemon:block/tumblestone/sky_tumblestone_cluster"
+  }
+}

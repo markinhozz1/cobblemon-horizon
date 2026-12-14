@@ -1,0 +1,8 @@
+id = "cobblemon"
+name = "Cobblemon"
+version = "1.8.4"
+description = "Adds Pokémon to the world, letting you find, battle, capture, and evolve them."
+authors = ["The Cobblemon Team"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]

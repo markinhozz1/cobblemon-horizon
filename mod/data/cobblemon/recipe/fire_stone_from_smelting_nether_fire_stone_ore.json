@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "cobblemon:nether_fire_stone_ore",
+  "result": {
+    "id": "cobblemon:fire_stone",
+    "count": 1
+  },
+  "experience": 0.2,
+  "cookingtime": 100
+}

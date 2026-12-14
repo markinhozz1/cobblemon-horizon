@@ -1,0 +1,601 @@
+{
+  "display": {
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        135,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        135,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ]
+    },
+    "fixed": {
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "ground": {
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "translation": [
+        0,
+        3.5,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        30,
+        -135,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ]
+    },
+    "head": {
+      "translation": [
+        0,
+        14.5,
+        0
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        135,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "translation": [
+        0,
+        5,
+        1.5
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        135,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "translation": [
+        0,
+        5,
+        1.5
+      ]
+    }
+  },
+  "elements": [
+    {
+      "faces": {
+        "east": {
+          "texture": "#pot",
+          "uv": [
+            5.5,
+            0,
+            6,
+            2.5
+          ]
+        },
+        "north": {
+          "texture": "#pot",
+          "uv": [
+            0,
+            0,
+            5.5,
+            2.5
+          ]
+        },
+        "south": {
+          "texture": "#pot",
+          "uv": [
+            6,
+            0,
+            11.5,
+            2.5
+          ]
+        },
+        "up": {
+          "texture": "#pot",
+          "uv": [
+            5.5,
+            0,
+            0,
+            0.5
+          ]
+        }
+      },
+      "from": [
+        3,
+        1,
+        2
+      ],
+      "name": "side",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          3,
+          7,
+          12
+        ]
+      },
+      "to": [
+        14,
+        6,
+        3
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#pot",
+          "uv": [
+            0,
+            0,
+            5.5,
+            2.5
+          ]
+        },
+        "south": {
+          "texture": "#pot",
+          "uv": [
+            5.5,
+            0,
+            6,
+            2.5
+          ]
+        },
+        "up": {
+          "rotation": 90,
+          "texture": "#pot",
+          "uv": [
+            5.5,
+            0,
+            0,
+            0.5
+          ]
+        },
+        "west": {
+          "texture": "#pot",
+          "uv": [
+            6,
+            0,
+            11.5,
+            2.5
+          ]
+        }
+      },
+      "from": [
+        13,
+        1,
+        3
+      ],
+      "name": "side",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          2,
+          7,
+          12
+        ]
+      },
+      "to": [
+        14,
+        6,
+        14
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#pot",
+          "uv": [
+            6,
+            0,
+            11.5,
+            2.5
+          ]
+        },
+        "north": {
+          "texture": "#pot",
+          "uv": [
+            5.5,
+            0,
+            6,
+            2.5
+          ]
+        },
+        "up": {
+          "rotation": 90,
+          "texture": "#pot",
+          "uv": [
+            0,
+            0,
+            5.5,
+            0.5
+          ]
+        },
+        "west": {
+          "texture": "#pot",
+          "uv": [
+            0,
+            0,
+            5.5,
+            2.5
+          ]
+        }
+      },
+      "from": [
+        2,
+        1,
+        2
+      ],
+      "name": "side",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          2,
+          7,
+          12
+        ]
+      },
+      "to": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#pot",
+          "uv": [
+            6,
+            0,
+            11.5,
+            2.5
+          ]
+        },
+        "south": {
+          "texture": "#pot",
+          "uv": [
+            0,
+            0,
+            5.5,
+            2.5
+          ]
+        },
+        "up": {
+          "texture": "#pot",
+          "uv": [
+            0,
+            0,
+            5.5,
+            0.5
+          ]
+        },
+        "west": {
+          "texture": "#pot",
+          "uv": [
+            5.5,
+            0,
+            6,
+            2.5
+          ]
+        }
+      },
+      "from": [
+        2,
+        1,
+        13
+      ],
+      "name": "side",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          3,
+          7,
+          12
+        ]
+      },
+      "to": [
+        13,
+        6,
+        14
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "rotation": 90,
+          "texture": "#pot",
+          "uv": [
+            2.5,
+            9,
+            0.5,
+            10
+          ]
+        },
+        "north": {
+          "rotation": 90,
+          "texture": "#pot",
+          "uv": [
+            2.5,
+            9,
+            3,
+            10
+          ]
+        },
+        "south": {
+          "rotation": 90,
+          "texture": "#pot",
+          "uv": [
+            0,
+            10,
+            0.5,
+            9
+          ]
+        },
+        "up": {
+          "rotation": 90,
+          "texture": "#pot",
+          "uv": [
+            0.5,
+            9,
+            2.5,
+            10
+          ]
+        },
+        "west": {
+          "texture": "#pot",
+          "uv": [
+            0.5,
+            10,
+            2.5,
+            9.5
+          ]
+        }
+      },
+      "from": [
+        0,
+        5,
+        6
+      ],
+      "name": "handle",
+      "to": [
+        2,
+        6,
+        10
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "rotation": 90,
+          "texture": "#pot",
+          "uv": [
+            0.5,
+            10,
+            2.5,
+            9
+          ]
+        },
+        "east": {
+          "texture": "#pot",
+          "uv": [
+            0.5,
+            9.5,
+            2.5,
+            10
+          ]
+        },
+        "north": {
+          "rotation": 90,
+          "texture": "#pot",
+          "uv": [
+            0,
+            10,
+            0.5,
+            9
+          ]
+        },
+        "south": {
+          "rotation": 90,
+          "texture": "#pot",
+          "uv": [
+            2.5,
+            10,
+            3,
+            9
+          ]
+        },
+        "up": {
+          "rotation": 90,
+          "texture": "#pot",
+          "uv": [
+            2.5,
+            10,
+            0.5,
+            9
+          ]
+        }
+      },
+      "from": [
+        14,
+        5,
+        6
+      ],
+      "name": "handle",
+      "to": [
+        16,
+        6,
+        10
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#pot",
+          "uv": [
+            0,
+            3,
+            6,
+            9
+          ]
+        },
+        "east": {
+          "texture": "#pot",
+          "uv": [
+            0,
+            2.5,
+            6,
+            3
+          ]
+        },
+        "north": {
+          "texture": "#pot",
+          "uv": [
+            0,
+            2.5,
+            6,
+            3
+          ]
+        },
+        "south": {
+          "texture": "#pot",
+          "uv": [
+            0,
+            2.5,
+            6,
+            3
+          ]
+        },
+        "up": {
+          "texture": "#pot",
+          "uv": [
+            6,
+            2.5,
+            12,
+            8.5
+          ]
+        },
+        "west": {
+          "texture": "#pot",
+          "uv": [
+            0,
+            2.5,
+            6,
+            3
+          ]
+        }
+      },
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "name": "bottom",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          2,
+          7,
+          12
+        ]
+      },
+      "to": [
+        14,
+        1,
+        14
+      ]
+    },
+    {
+      "faces": {
+        "up": {
+          "texture": "#broth",
+          "tintindex": 0,
+          "uv": [
+            3,
+            3,
+            13,
+            13
+          ]
+        }
+      },
+      "from": [
+        3,
+        4,
+        3
+      ],
+      "name": "broth",
+      "to": [
+        13,
+        4,
+        13
+      ]
+    }
+  ],
+  "format_version": "1.21.6",
+  "parent": "block/block",
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "broth": "cobblemon:block/campfire_pot/campfire_pot_broth",
+    "particle": "cobblemon:block/campfire_pot/campfire_pot_red",
+    "pot": "cobblemon:block/campfire_pot/campfire_pot_red"
+  }
+}

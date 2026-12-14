@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:black_apricorn",
+    "c": "minecraft:iron_ingot",
+    "l": "cobblemon:black_tumblestone",
+    "r": "cobblemon:black_tumblestone",
+    "t": "cobblemon:black_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:ancient_leaden_ball",
+    "count": 4
+  }
+}

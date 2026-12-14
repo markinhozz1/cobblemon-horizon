@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IGI",
+    "I I",
+    "R B"
+  ],
+  "key": {
+    "B": "minecraft:lapis_lazuli",
+    "G": "cobblemon:electric_gem",
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "cobblemon:magnet",
+    "count": 1
+  }
+}

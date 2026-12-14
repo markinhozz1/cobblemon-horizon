@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:green_apricorn",
+    "c": "minecraft:gold_ingot",
+    "l": "cobblemon:black_apricorn",
+    "r": "cobblemon:black_apricorn",
+    "t": "cobblemon:green_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:dusk_ball",
+    "count": 4
+  }
+}

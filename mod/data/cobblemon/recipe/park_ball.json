@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:green_apricorn",
+    "c": "minecraft:iron_ingot",
+    "l": "cobblemon:green_apricorn",
+    "r": "cobblemon:green_apricorn",
+    "t": "cobblemon:red_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:park_ball",
+    "count": 4
+  }
+}

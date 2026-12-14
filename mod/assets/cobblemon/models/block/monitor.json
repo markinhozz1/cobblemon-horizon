@@ -1,0 +1,402 @@
+{
+  "display": {
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        135,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        135,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "fixed": {
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "ground": {
+      "scale": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "scale": [
+        0.625,
+        0.625,
+        0.625
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        135,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        135,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            7.5,
+            0,
+            0.5,
+            1
+          ]
+        },
+        "east": {
+          "texture": "#side",
+          "uv": [
+            1,
+            0,
+            15,
+            2
+          ]
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0.5,
+            0,
+            7.5,
+            1
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0.5,
+            8,
+            7.5,
+            9
+          ]
+        },
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            15.5,
+            7.5,
+            8.5,
+            0.5
+          ]
+        },
+        "west": {
+          "texture": "#side",
+          "uv": [
+            15,
+            0,
+            1,
+            2
+          ]
+        }
+      },
+      "from": [
+        1,
+        14,
+        1
+      ],
+      "name": "top",
+      "to": [
+        15,
+        16,
+        15
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#side",
+          "uv": [
+            1,
+            2,
+            15,
+            10
+          ]
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0.5,
+            1,
+            1.5,
+            5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            6.5,
+            9,
+            7.5,
+            13
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            1,
+            1.5,
+            5
+          ]
+        }
+      },
+      "from": [
+        13,
+        6,
+        1
+      ],
+      "name": "side_right",
+      "to": [
+        15,
+        14,
+        15
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            6.5,
+            1,
+            7,
+            5
+          ]
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            6.5,
+            1,
+            7.5,
+            5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0.5,
+            9,
+            1.5,
+            13
+          ]
+        },
+        "west": {
+          "texture": "#side",
+          "uv": [
+            15,
+            2,
+            1,
+            10
+          ]
+        }
+      },
+      "from": [
+        1,
+        6,
+        1
+      ],
+      "name": "side_left",
+      "to": [
+        3,
+        14,
+        15
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            9.5,
+            10,
+            14.5,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            9,
+            6.5,
+            13
+          ]
+        }
+      },
+      "from": [
+        3,
+        6,
+        3
+      ],
+      "name": "back",
+      "to": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#screen",
+          "uv": [
+            3,
+            4,
+            13,
+            12
+          ]
+        }
+      },
+      "from": [
+        3,
+        6,
+        2
+      ],
+      "name": "screen",
+      "to": [
+        13,
+        14,
+        2
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            15.5,
+            8.5,
+            8.5,
+            15.5
+          ]
+        },
+        "east": {
+          "texture": "#side",
+          "uv": [
+            1,
+            10,
+            15,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0.5,
+            5,
+            7.5,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0.5,
+            13,
+            7.5,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            7.5,
+            5.5,
+            0.5,
+            5
+          ]
+        },
+        "west": {
+          "texture": "#side",
+          "uv": [
+            15,
+            10,
+            1,
+            16
+          ]
+        }
+      },
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "name": "base",
+      "to": [
+        15,
+        6,
+        15
+      ]
+    }
+  ],
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "particle": "cobblemon:block/functional/monitor/monitor_particle",
+    "screen": "cobblemon:block/functional/monitor/monitor_screen",
+    "side": "cobblemon:block/functional/monitor/monitor_side",
+    "texture": "cobblemon:block/functional/monitor/monitor"
+  }
+}

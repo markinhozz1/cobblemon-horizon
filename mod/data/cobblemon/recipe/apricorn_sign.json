@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    " X "
+  ],
+  "key": {
+    "#": "cobblemon:apricorn_planks",
+    "X": "minecraft:stick"
+  },
+  "result": {
+    "id": "cobblemon:apricorn_sign",
+    "count": 3
+  }
+}

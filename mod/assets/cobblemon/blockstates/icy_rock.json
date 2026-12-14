@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/icy_rock"
+    },
+    "facing=east": {
+      "model": "cobblemon:block/icy_rock",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cobblemon:block/icy_rock",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cobblemon:block/icy_rock",
+      "y": 270
+    }
+  }
+}

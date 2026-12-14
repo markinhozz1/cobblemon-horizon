@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cobblemon:bug_gem",
+    "minecraft:iron_nugget",
+    "minecraft:string",
+    "minecraft:paper"
+  ],
+  "result": {
+    "id": "cobblemon:silver_powder",
+    "count": 1
+  }
+}

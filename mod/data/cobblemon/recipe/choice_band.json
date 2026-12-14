@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QLQ",
+    "RML",
+    "QRQ"
+  ],
+  "key": {
+    "L": "minecraft:lapis_lazuli",
+    "M": "cobblemon:muscle_band",
+    "Q": "minecraft:quartz",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "cobblemon:choice_band",
+    "count": 1
+  }
+}

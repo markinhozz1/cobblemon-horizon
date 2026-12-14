@@ -1,0 +1,8 @@
+{
+  "ambientocclusion": false,
+  "gui_light": "front",
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "cobblemon:block/type_gems/large_dark_gem_bud"
+  }
+}

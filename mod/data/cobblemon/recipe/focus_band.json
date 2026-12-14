@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LIL",
+    "D I",
+    "LDL"
+  ],
+  "key": {
+    "D": "minecraft:blaze_powder",
+    "I": "minecraft:copper_ingot",
+    "L": "minecraft:leather"
+  },
+  "result": {
+    "id": "cobblemon:focus_band",
+    "count": 1
+  }
+}

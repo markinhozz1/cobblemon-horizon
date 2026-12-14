@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:block/ether_3",
+  "textures": {
+    "particle": "cobblemon:block/decorative/elixir",
+    "texture": "cobblemon:block/decorative/elixir"
+  }
+}

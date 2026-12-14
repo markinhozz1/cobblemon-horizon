@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#S#",
+    "#C#",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:diamond",
+    "C": "minecraft:cobblestone",
+    "S": "cobblemon:automaton_armor_trim_smithing_template"
+  },
+  "result": {
+    "id": "cobblemon:automaton_armor_trim_smithing_template",
+    "count": 2
+  }
+}

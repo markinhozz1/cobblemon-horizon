@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "STB",
+    "TET",
+    "BTS"
+  ],
+  "key": {
+    "B": "cobblemon:black_sludge",
+    "E": "minecraft:ender_pearl",
+    "S": "minecraft:fermented_spider_eye",
+    "T": "minecraft:tinted_glass"
+  },
+  "result": {
+    "id": "cobblemon:toxic_orb",
+    "count": 1
+  }
+}

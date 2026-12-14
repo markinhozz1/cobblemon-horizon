@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "cobblemon:apricorn_log"
+  },
+  "result": {
+    "id": "cobblemon:apricorn_wood",
+    "count": 3
+  }
+}

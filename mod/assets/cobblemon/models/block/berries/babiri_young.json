@@ -1,0 +1,272 @@
+{
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "rotation": 270,
+          "texture": "#2",
+          "tintindex": 0,
+          "uv": [
+            3,
+            14,
+            5,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#2",
+          "tintindex": 0,
+          "uv": [
+            3,
+            14,
+            5,
+            16
+          ]
+        }
+      },
+      "from": [
+        4,
+        -1,
+        4
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "x",
+        "origin": [
+          8,
+          -1,
+          8
+        ]
+      },
+      "to": [
+        8,
+        -1,
+        8
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "rotation": 180,
+          "texture": "#2",
+          "tintindex": 0,
+          "uv": [
+            3,
+            14,
+            5,
+            16
+          ]
+        },
+        "up": {
+          "rotation": 90,
+          "texture": "#2",
+          "tintindex": 0,
+          "uv": [
+            3,
+            14,
+            5,
+            16
+          ]
+        }
+      },
+      "from": [
+        8,
+        -1,
+        4
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "z",
+        "origin": [
+          8,
+          -1,
+          8
+        ]
+      },
+      "to": [
+        12,
+        -1,
+        8
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "rotation": 90,
+          "texture": "#2",
+          "tintindex": 0,
+          "uv": [
+            3,
+            14,
+            5,
+            16
+          ]
+        },
+        "up": {
+          "rotation": 180,
+          "texture": "#2",
+          "tintindex": 0,
+          "uv": [
+            3,
+            14,
+            5,
+            16
+          ]
+        }
+      },
+      "from": [
+        8,
+        -1,
+        8
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "x",
+        "origin": [
+          8,
+          -1,
+          8
+        ]
+      },
+      "to": [
+        12,
+        -1,
+        12
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#2",
+          "tintindex": 0,
+          "uv": [
+            3,
+            14,
+            5,
+            16
+          ]
+        },
+        "up": {
+          "rotation": 270,
+          "texture": "#2",
+          "tintindex": 0,
+          "uv": [
+            3,
+            14,
+            5,
+            16
+          ]
+        }
+      },
+      "from": [
+        4,
+        -1,
+        8
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "z",
+        "origin": [
+          8,
+          -1,
+          8
+        ]
+      },
+      "to": [
+        8,
+        -1,
+        12
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#2",
+          "tintindex": 0,
+          "uv": [
+            9,
+            8.5,
+            6,
+            13.5
+          ]
+        },
+        "south": {
+          "texture": "#2",
+          "tintindex": 0,
+          "uv": [
+            6,
+            8.5,
+            9,
+            13.5
+          ]
+        }
+      },
+      "from": [
+        4,
+        -1,
+        7.99
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "z",
+        "origin": [
+          8,
+          -1,
+          8
+        ]
+      },
+      "to": [
+        10,
+        9,
+        7.99
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#2",
+          "tintindex": 0,
+          "uv": [
+            9.5,
+            7.5,
+            13,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#2",
+          "tintindex": 0,
+          "uv": [
+            13,
+            7.5,
+            9.5,
+            16
+          ]
+        }
+      },
+      "from": [
+        6,
+        -1,
+        8.01
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "z",
+        "origin": [
+          8,
+          -1,
+          8
+        ]
+      },
+      "to": [
+        13,
+        16,
+        8.01
+      ]
+    }
+  ],
+  "textures": {
+    "2": "cobblemon:block/berries/babiri_tree",
+    "particle": "cobblemon:block/berries/babiri_tree"
+  }
+}

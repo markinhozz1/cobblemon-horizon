@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/monitor_damaged_glitching",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "cobblemon:block/monitor_damaged_glitching",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cobblemon:block/monitor_damaged_glitching"
+    },
+    "facing=west": {
+      "model": "cobblemon:block/monitor_damaged_glitching",
+      "y": 90
+    }
+  }
+}

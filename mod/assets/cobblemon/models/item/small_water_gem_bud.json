@@ -1,0 +1,32 @@
+{
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ],
+      "translation": [
+        0,
+        6,
+        0
+      ]
+    },
+    "fixed": {
+      "translation": [
+        0,
+        7,
+        0
+      ]
+    }
+  },
+  "parent": "item/amethyst_bud",
+  "textures": {
+    "layer0": "cobblemon:block/type_gems/small_water_gem_bud"
+  }
+}

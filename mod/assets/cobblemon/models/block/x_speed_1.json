@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:block/dire_hit_1",
+  "textures": {
+    "particle": "cobblemon:block/decorative/x_speed",
+    "texture": "cobblemon:block/decorative/x_speed"
+  }
+}

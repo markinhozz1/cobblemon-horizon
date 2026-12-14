@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#"
+  ],
+  "key": {
+    "#": "cobblemon:relic_coin_sack"
+  },
+  "result": {
+    "id": "cobblemon:relic_coin_pouch",
+    "count": 9
+  }
+}

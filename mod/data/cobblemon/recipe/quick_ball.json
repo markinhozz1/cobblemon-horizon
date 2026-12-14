@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:blue_apricorn",
+    "c": "minecraft:gold_ingot",
+    "l": "cobblemon:yellow_apricorn",
+    "r": "cobblemon:yellow_apricorn",
+    "t": "cobblemon:blue_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:quick_ball",
+    "count": 4
+  }
+}

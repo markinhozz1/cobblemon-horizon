@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DS",
+    "HD"
+  ],
+  "key": {
+    "D": "minecraft:dripstone_block",
+    "H": "cobblemon:hard_stone",
+    "S": [
+      "cobblemon:fire_stone",
+      "cobblemon:fire_gem"
+    ]
+  },
+  "result": {
+    "id": "cobblemon:heat_rock",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TLT",
+    "SAS"
+  ],
+  "key": {
+    "A": "cobblemon:blank_tm",
+    "L": "minecraft:sea_lantern",
+    "S": "minecraft:sculk",
+    "T": "minecraft:tinted_glass"
+  },
+  "result": {
+    "id": "cobblemon:dubious_disc",
+    "count": 1
+  }
+}

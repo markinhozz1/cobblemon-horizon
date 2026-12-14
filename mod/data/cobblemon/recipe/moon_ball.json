@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:yellow_apricorn",
+    "c": "minecraft:iron_ingot",
+    "l": "cobblemon:blue_apricorn",
+    "r": "cobblemon:black_apricorn",
+    "t": "cobblemon:yellow_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:moon_ball",
+    "count": 4
+  }
+}

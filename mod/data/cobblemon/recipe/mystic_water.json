@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "S S",
+    "WS "
+  ],
+  "key": {
+    "S": "minecraft:string",
+    "W": "cobblemon:water_gem"
+  },
+  "result": {
+    "id": "cobblemon:mystic_water",
+    "count": 1
+  }
+}

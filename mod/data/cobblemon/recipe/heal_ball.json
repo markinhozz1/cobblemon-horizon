@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:pink_apricorn",
+    "c": "minecraft:copper_ingot",
+    "l": "cobblemon:white_apricorn",
+    "r": "cobblemon:white_apricorn",
+    "t": "cobblemon:pink_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:heal_ball",
+    "count": 4
+  }
+}

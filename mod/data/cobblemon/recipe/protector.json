@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    "SCS",
+    "B B"
+  ],
+  "key": {
+    "B": "minecraft:brick",
+    "C": "minecraft:copper_ingot",
+    "S": "minecraft:armadillo_scute"
+  },
+  "result": {
+    "id": "cobblemon:protector",
+    "count": 1
+  }
+}

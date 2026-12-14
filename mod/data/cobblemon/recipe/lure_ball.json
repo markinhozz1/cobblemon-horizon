@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:green_apricorn",
+    "c": "minecraft:iron_ingot",
+    "l": "cobblemon:blue_apricorn",
+    "r": "cobblemon:blue_apricorn",
+    "t": "cobblemon:red_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:lure_ball",
+    "count": 4
+  }
+}

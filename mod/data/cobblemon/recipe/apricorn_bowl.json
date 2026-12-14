@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "# #",
+    " # "
+  ],
+  "key": {
+    "#": [
+      "cobblemon:black_apricorn",
+      "cobblemon:blue_apricorn",
+      "cobblemon:green_apricorn",
+      "cobblemon:pink_apricorn",
+      "cobblemon:red_apricorn",
+      "cobblemon:white_apricorn",
+      "cobblemon:yellow_apricorn"
+    ]
+  },
+  "result": {
+    "id": "minecraft:bowl",
+    "count": 3
+  }
+}

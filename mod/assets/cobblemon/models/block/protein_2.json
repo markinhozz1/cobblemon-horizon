@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:block/vitamin_2",
+  "textures": {
+    "particle": "cobblemon:block/decorative/protein",
+    "texture": "cobblemon:block/decorative/protein"
+  }
+}

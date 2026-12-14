@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PTS",
+    "TET",
+    "STP"
+  ],
+  "key": {
+    "E": "minecraft:ender_pearl",
+    "P": "minecraft:blaze_powder",
+    "S": [
+      "cobblemon:fire_stone",
+      "cobblemon:fire_gem"
+    ],
+    "T": "minecraft:tinted_glass"
+  },
+  "result": {
+    "id": "cobblemon:flame_orb",
+    "count": 1
+  }
+}

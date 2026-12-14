@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DS",
+    "HD"
+  ],
+  "key": {
+    "D": "minecraft:dripstone_block",
+    "H": "cobblemon:hard_stone",
+    "S": [
+      "cobblemon:water_stone",
+      "cobblemon:water_gem"
+    ]
+  },
+  "result": {
+    "id": "cobblemon:damp_rock",
+    "count": 1
+  }
+}

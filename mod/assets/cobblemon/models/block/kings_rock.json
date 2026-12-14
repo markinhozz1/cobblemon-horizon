@@ -1,0 +1,192 @@
+{
+  "ambientocclusion": false,
+  "display": {
+    "head": {
+      "scale": [
+        1.6,
+        1.6,
+        1.6
+      ],
+      "translation": [
+        0,
+        19,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "faces": {
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            6,
+            8,
+            0,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            8,
+            6,
+            16
+          ]
+        }
+      },
+      "from": [
+        5,
+        0,
+        11
+      ],
+      "name": "back",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          4,
+          7
+        ]
+      },
+      "to": [
+        11,
+        8,
+        11
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            6,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            6,
+            0,
+            0,
+            8
+          ]
+        }
+      },
+      "from": [
+        5,
+        0,
+        5
+      ],
+      "name": "front",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          4,
+          9
+        ]
+      },
+      "to": [
+        11,
+        8,
+        5
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            6,
+            0,
+            12,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            12,
+            0,
+            6,
+            8
+          ]
+        }
+      },
+      "from": [
+        11,
+        0,
+        5
+      ],
+      "name": "right",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7,
+          4,
+          8
+        ]
+      },
+      "to": [
+        11,
+        8,
+        11
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            12,
+            8,
+            6,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            6,
+            8,
+            12,
+            16
+          ]
+        }
+      },
+      "from": [
+        5,
+        0,
+        5
+      ],
+      "name": "left",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          9,
+          4,
+          8
+        ]
+      },
+      "to": [
+        5,
+        8,
+        11
+      ]
+    }
+  ],
+  "gui_light": "front",
+  "textures": {
+    "particle": "cobblemon:item/wearable/kings_rock",
+    "texture": "cobblemon:item/wearable/kings_rock"
+  }
+}

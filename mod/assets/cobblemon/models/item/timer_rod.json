@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld_rod",
+  "textures": {
+    "layer0": "cobblemon:item/fishing/timer_rod"
+  }
+}

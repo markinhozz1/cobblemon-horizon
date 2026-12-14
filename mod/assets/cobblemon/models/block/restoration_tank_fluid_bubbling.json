@@ -1,0 +1,62 @@
+{
+  "elements": [
+    {
+      "faces": {
+        "east": {
+          "texture": "#1",
+          "uv": [
+            0,
+            0.5,
+            6.5,
+            13
+          ]
+        },
+        "north": {
+          "texture": "#1",
+          "uv": [
+            0,
+            0.5,
+            6.5,
+            13
+          ]
+        },
+        "south": {
+          "texture": "#1",
+          "uv": [
+            0,
+            0.5,
+            6.5,
+            13
+          ]
+        },
+        "west": {
+          "texture": "#1",
+          "uv": [
+            0,
+            0.5,
+            6.5,
+            13
+          ]
+        }
+      },
+      "from": [
+        1.5,
+        3,
+        1.5
+      ],
+      "name": "full-bubbling",
+      "to": [
+        14.5,
+        28,
+        14.5
+      ]
+    }
+  ],
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "1": "cobblemon:block/functional/restoration_tank_fluid_bubbling"
+  }
+}

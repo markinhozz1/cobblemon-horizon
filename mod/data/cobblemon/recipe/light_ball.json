@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QTG",
+    "TET",
+    "GTQ"
+  ],
+  "key": {
+    "E": "minecraft:ender_pearl",
+    "G": [
+      "cobblemon:thunder_stone",
+      "cobblemon:electric_gem"
+    ],
+    "Q": "minecraft:quartz",
+    "T": "minecraft:tinted_glass"
+  },
+  "result": {
+    "id": "cobblemon:light_ball",
+    "count": 1
+  }
+}

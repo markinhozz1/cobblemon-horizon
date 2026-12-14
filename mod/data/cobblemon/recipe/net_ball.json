@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:white_apricorn",
+    "c": "minecraft:iron_ingot",
+    "l": "cobblemon:blue_apricorn",
+    "r": "cobblemon:blue_apricorn",
+    "t": "cobblemon:black_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:net_ball",
+    "count": 4
+  }
+}

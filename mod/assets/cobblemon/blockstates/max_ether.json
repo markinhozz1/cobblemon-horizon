@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/max_ether_1"
+    },
+    "facing=east": {
+      "model": "cobblemon:block/max_ether_1",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cobblemon:block/max_ether_1",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cobblemon:block/max_ether_1",
+      "y": 270
+    }
+  }
+}

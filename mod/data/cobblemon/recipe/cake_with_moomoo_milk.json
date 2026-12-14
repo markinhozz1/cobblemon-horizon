@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "SES",
+    "WWW"
+  ],
+  "key": {
+    "E": "minecraft:egg",
+    "M": "cobblemon:moomoo_milk",
+    "S": "minecraft:sugar",
+    "W": "minecraft:wheat"
+  },
+  "result": {
+    "id": "minecraft:cake",
+    "count": 1
+  }
+}

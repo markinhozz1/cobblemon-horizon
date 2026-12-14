@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:item/wearable/template_glasses",
+  "textures": {
+    "particle": "cobblemon:item/wearable/choice_specs",
+    "texture": "cobblemon:item/wearable/choice_specs"
+  }
+}

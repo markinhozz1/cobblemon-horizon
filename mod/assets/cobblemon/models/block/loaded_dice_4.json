@@ -1,0 +1,329 @@
+{
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "texture": "#0",
+          "uv": [
+            9,
+            0,
+            6,
+            3
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            3,
+            3,
+            6
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            3,
+            3,
+            6,
+            6
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            9,
+            3,
+            12,
+            6
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            6,
+            3,
+            3,
+            0
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            6,
+            3,
+            9,
+            6
+          ]
+        }
+      },
+      "from": [
+        2,
+        0,
+        11
+      ],
+      "name": "1",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          2,
+          0,
+          11
+        ]
+      },
+      "to": [
+        5,
+        3,
+        14
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "texture": "#0",
+          "uv": [
+            9,
+            10,
+            6,
+            13
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            13,
+            3,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            3,
+            13,
+            6,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            9,
+            13,
+            12,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            6,
+            13,
+            3,
+            10
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            6,
+            13,
+            9,
+            16
+          ]
+        }
+      },
+      "from": [
+        6,
+        0,
+        10
+      ],
+      "name": "2",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          6,
+          0,
+          10
+        ]
+      },
+      "to": [
+        9,
+        3,
+        13
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "rotation": 90,
+          "texture": "#0",
+          "uv": [
+            10,
+            10,
+            13,
+            7
+          ]
+        },
+        "east": {
+          "rotation": 90,
+          "texture": "#0",
+          "uv": [
+            13,
+            13,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "rotation": 90,
+          "texture": "#0",
+          "uv": [
+            13,
+            10,
+            16,
+            13
+          ]
+        },
+        "south": {
+          "rotation": 90,
+          "texture": "#0",
+          "uv": [
+            13,
+            4,
+            16,
+            7
+          ]
+        },
+        "up": {
+          "rotation": 90,
+          "texture": "#0",
+          "uv": [
+            13,
+            13,
+            10,
+            10
+          ]
+        },
+        "west": {
+          "rotation": 90,
+          "texture": "#0",
+          "uv": [
+            13,
+            7,
+            16,
+            10
+          ]
+        }
+      },
+      "from": [
+        3,
+        0,
+        7
+      ],
+      "name": "3",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          3,
+          0,
+          7
+        ]
+      },
+      "to": [
+        6,
+        3,
+        10
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#0",
+          "uv": [
+            9,
+            0,
+            6,
+            3
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            3,
+            3,
+            6
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            3,
+            3,
+            6,
+            6
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            9,
+            3,
+            12,
+            6
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            6,
+            3,
+            3,
+            0
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            6,
+            3,
+            9,
+            6
+          ]
+        }
+      },
+      "from": [
+        4,
+        3,
+        9
+      ],
+      "name": "4",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          4,
+          3,
+          9
+        ]
+      },
+      "to": [
+        7,
+        6,
+        12
+      ]
+    }
+  ],
+  "textures": {
+    "0": "cobblemon:block/decorative/loaded_dice",
+    "particle": "cobblemon:item/held_items/loaded_dice"
+  }
+}

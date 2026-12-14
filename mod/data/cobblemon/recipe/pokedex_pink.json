@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IAC",
+    "ISI",
+    "IAC"
+  ],
+  "key": {
+    "A": "cobblemon:pink_apricorn",
+    "C": "minecraft:copper_ingot",
+    "I": "minecraft:iron_ingot",
+    "S": [
+      "cobblemon:bright_powder",
+      "minecraft:glow_ink_sac",
+      "minecraft:redstone",
+      "minecraft:glowstone_dust",
+      "minecraft:blaze_powder",
+      "minecraft:prismarine_crystals",
+      "minecraft:amethyst_shard"
+    ]
+  },
+  "result": {
+    "id": "cobblemon:pokedex_pink",
+    "count": 1
+  }
+}

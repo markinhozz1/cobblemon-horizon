@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cobblemon:fairy_gem",
+    "minecraft:feather",
+    "minecraft:quartz",
+    "minecraft:amethyst_shard"
+  ],
+  "result": {
+    "id": "cobblemon:fairy_feather",
+    "count": 1
+  }
+}

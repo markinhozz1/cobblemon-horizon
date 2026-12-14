@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "cobblemon:apricorn_planks"
+  },
+  "result": {
+    "id": "cobblemon:apricorn_slab",
+    "count": 6
+  }
+}

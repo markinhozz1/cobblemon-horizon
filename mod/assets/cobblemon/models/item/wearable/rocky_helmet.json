@@ -1,0 +1,359 @@
+{
+  "display": {
+    "head": {
+      "scale": [
+        1.825,
+        1.825,
+        1.825
+      ],
+      "translation": [
+        0,
+        5,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            8,
+            2,
+            12,
+            6
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            4,
+            2
+          ]
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            4,
+            0,
+            8,
+            2
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            12,
+            0,
+            16,
+            2
+          ]
+        },
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            4,
+            6,
+            0,
+            2
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            8,
+            0,
+            12,
+            2
+          ]
+        }
+      },
+      "from": [
+        4,
+        6,
+        4
+      ],
+      "name": "helmet",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          6,
+          8
+        ]
+      },
+      "to": [
+        12,
+        10,
+        12
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            8,
+            2,
+            4,
+            6
+          ]
+        },
+        "up": {
+          "rotation": 180,
+          "texture": "#texture",
+          "uv": [
+            4,
+            2,
+            8,
+            6
+          ]
+        }
+      },
+      "from": [
+        3.5,
+        5.5,
+        3.5
+      ],
+      "name": "bottom",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          15.25,
+          14.5,
+          15.25
+        ]
+      },
+      "to": [
+        12.5,
+        5.5,
+        12.5
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            16,
+            2,
+            12,
+            6
+          ]
+        },
+        "up": {
+          "rotation": 180,
+          "texture": "#texture",
+          "uv": [
+            12,
+            2,
+            16,
+            6
+          ]
+        }
+      },
+      "from": [
+        3.5,
+        10.5,
+        3.5
+      ],
+      "name": "bottom",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          15.25,
+          19.5,
+          15.25
+        ]
+      },
+      "to": [
+        12.5,
+        10.5,
+        12.5
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            4,
+            7,
+            8,
+            9
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            8,
+            7,
+            4,
+            9
+          ]
+        }
+      },
+      "from": [
+        3.5,
+        5.5,
+        3.5
+      ],
+      "name": "front",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          15.25,
+          19,
+          15.5
+        ]
+      },
+      "to": [
+        12.5,
+        10.5,
+        3.5
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            12,
+            7,
+            8,
+            9
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            8,
+            7,
+            12,
+            9
+          ]
+        }
+      },
+      "from": [
+        3.5,
+        5.5,
+        3.5
+      ],
+      "name": "left",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          15.5,
+          19,
+          15.25
+        ]
+      },
+      "to": [
+        3.5,
+        10.5,
+        12.5
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            7,
+            4,
+            9
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            4,
+            7,
+            0,
+            9
+          ]
+        }
+      },
+      "from": [
+        12.5,
+        5.5,
+        3.5
+      ],
+      "name": "right",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          24.5,
+          19,
+          15.25
+        ]
+      },
+      "to": [
+        12.5,
+        10.5,
+        12.5
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            16,
+            7,
+            12,
+            9
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            12,
+            7,
+            16,
+            9
+          ]
+        }
+      },
+      "from": [
+        3.5,
+        5.5,
+        12.5
+      ],
+      "name": "back",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          15.25,
+          19,
+          24.5
+        ]
+      },
+      "to": [
+        12.5,
+        10.5,
+        12.5
+      ]
+    }
+  ],
+  "gui_light": "front",
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "particle": "cobblemon:item/wearable/rocky_helmet",
+    "texture": "cobblemon:item/wearable/rocky_helmet"
+  }
+}

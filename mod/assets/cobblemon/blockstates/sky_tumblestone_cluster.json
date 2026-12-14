@@ -1,0 +1,23 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/sky_tumblestone_cluster",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "cobblemon:block/sky_tumblestone_cluster",
+      "x": 90,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cobblemon:block/sky_tumblestone_cluster",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cobblemon:block/sky_tumblestone_cluster",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

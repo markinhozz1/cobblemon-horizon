@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CC",
+    "ID",
+    "II"
+  ],
+  "key": {
+    "C": "minecraft:chain",
+    "D": "minecraft:light_gray_dye",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "cobblemon:light_gray_plaque",
+    "count": 1
+  }
+}

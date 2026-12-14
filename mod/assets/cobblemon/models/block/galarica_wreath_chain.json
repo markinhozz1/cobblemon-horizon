@@ -1,0 +1,99 @@
+{
+  "elements": [
+    {
+      "faces": {
+        "east": {
+          "texture": "#0",
+          "uv": [
+            14.5,
+            5,
+            16,
+            6
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            16,
+            5,
+            14.5,
+            6
+          ]
+        }
+      },
+      "from": [
+        8,
+        14,
+        6.5
+      ],
+      "name": "chain",
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "shade": false,
+      "to": [
+        8,
+        16,
+        9.5
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#0",
+          "uv": [
+            16,
+            2.5,
+            14.5,
+            3.5
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            14.5,
+            2.5,
+            16,
+            3.5
+          ]
+        }
+      },
+      "from": [
+        6.5,
+        13,
+        8
+      ],
+      "name": "chain",
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "shade": false,
+      "to": [
+        9.5,
+        15,
+        8
+      ]
+    }
+  ],
+  "gui_light": "front",
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "0": "cobblemon:block/decorative/galarica_wreath",
+    "particle": "cobblemon:block/crops/galarica_nut_bush_stage3"
+  }
+}

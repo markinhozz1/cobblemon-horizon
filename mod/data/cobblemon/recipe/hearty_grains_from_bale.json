@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cobblemon:hearty_grain_bale"
+  ],
+  "result": {
+    "id": "cobblemon:hearty_grains",
+    "count": 9
+  }
+}

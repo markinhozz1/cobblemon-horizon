@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/metronome"
+    },
+    "facing=east": {
+      "model": "cobblemon:block/metronome",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cobblemon:block/metronome",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cobblemon:block/metronome",
+      "y": 270
+    }
+  }
+}

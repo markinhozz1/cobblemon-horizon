@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P P",
+    "SCS",
+    " S "
+  ],
+  "key": {
+    "C": "minecraft:leather_chestplate",
+    "P": "cobblemon:protector",
+    "S": "minecraft:armadillo_scute"
+  },
+  "result": {
+    "id": "cobblemon:assault_vest",
+    "count": 1
+  }
+}

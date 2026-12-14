@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:block/plaque_hanging",
+  "textures": {
+    "particle": "cobblemon:block/plaques/yellow_plaque",
+    "texture": "cobblemon:block/plaques/yellow_plaque"
+  }
+}

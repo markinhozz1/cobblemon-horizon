@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    " X "
+  ],
+  "key": {
+    "#": "cobblemon:saccharine_planks",
+    "X": "minecraft:stick"
+  },
+  "result": {
+    "id": "cobblemon:saccharine_sign",
+    "count": 3
+  }
+}

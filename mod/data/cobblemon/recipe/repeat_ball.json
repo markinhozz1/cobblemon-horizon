@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:yellow_apricorn",
+    "c": "minecraft:gold_ingot",
+    "l": "cobblemon:red_apricorn",
+    "r": "cobblemon:red_apricorn",
+    "t": "cobblemon:black_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:repeat_ball",
+    "count": 4
+  }
+}

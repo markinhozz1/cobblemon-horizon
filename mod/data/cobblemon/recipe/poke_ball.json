@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:red_apricorn",
+    "c": "minecraft:copper_ingot",
+    "l": "cobblemon:red_apricorn",
+    "r": "cobblemon:red_apricorn",
+    "t": "cobblemon:red_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:poke_ball",
+    "count": 4
+  }
+}

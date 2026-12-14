@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MCD",
+    "C C",
+    "DCM"
+  ],
+  "key": {
+    "C": "minecraft:white_concrete",
+    "D": "minecraft:diamond",
+    "M": "cobblemon:blue_mint_leaf"
+  },
+  "result": {
+    "id": "cobblemon:power_belt",
+    "count": 1
+  }
+}

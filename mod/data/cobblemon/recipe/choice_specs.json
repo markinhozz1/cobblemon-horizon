@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B B",
+    "GWG",
+    "RGR"
+  ],
+  "key": {
+    "B": "minecraft:blaze_rod",
+    "G": "minecraft:gold_ingot",
+    "R": "minecraft:redstone",
+    "W": "cobblemon:wise_glasses"
+  },
+  "result": {
+    "id": "cobblemon:choice_specs",
+    "count": 1
+  }
+}

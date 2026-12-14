@@ -1,0 +1,118 @@
+{
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            14,
+            15,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            2,
+            2,
+            14
+          ]
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            2,
+            15,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            2,
+            1,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            0,
+            1,
+            2
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            14,
+            2,
+            16,
+            14
+          ]
+        }
+      },
+      "from": [
+        1,
+        0,
+        7
+      ],
+      "name": "plaque",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          0,
+          16,
+          0
+        ]
+      },
+      "to": [
+        15,
+        12,
+        9
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#chains",
+          "uv": [
+            5,
+            3,
+            15,
+            7
+          ]
+        },
+        "south": {
+          "texture": "#chains",
+          "uv": [
+            5,
+            3,
+            15,
+            7
+          ]
+        }
+      },
+      "from": [
+        3,
+        12,
+        8
+      ],
+      "name": "chains",
+      "to": [
+        13,
+        16,
+        8
+      ]
+    }
+  ],
+  "textures": {
+    "chains": "cobblemon:block/plaques/plaque_accessories"
+  }
+}

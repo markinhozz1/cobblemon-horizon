@@ -1,0 +1,193 @@
+{
+  "ambientocclusion": false,
+  "elements": [
+    {
+      "faces": {
+        "east": {
+          "texture": "#flower",
+          "uv": [
+            8,
+            5.5,
+            11.5,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#flower",
+          "uv": [
+            8,
+            5.5,
+            11.5,
+            16
+          ]
+        }
+      },
+      "from": [
+        13.75,
+        0,
+        10.85
+      ],
+      "name": "stem",
+      "rotation": {
+        "angle": -45,
+        "axis": "y",
+        "origin": [
+          13.75,
+          0,
+          14
+        ],
+        "rescale": true
+      },
+      "shade": false,
+      "to": [
+        13.75,
+        21,
+        17.15
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#flower",
+          "uv": [
+            8,
+            5.5,
+            11.5,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#flower",
+          "uv": [
+            8,
+            5.5,
+            11.5,
+            16
+          ]
+        }
+      },
+      "from": [
+        10.6,
+        0,
+        14
+      ],
+      "name": "stem",
+      "rotation": {
+        "angle": -45,
+        "axis": "y",
+        "origin": [
+          13.75,
+          0,
+          14
+        ],
+        "rescale": true
+      },
+      "shade": false,
+      "to": [
+        16.9,
+        21,
+        14
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "rotation": 270,
+          "texture": "#flower",
+          "uv": [
+            0,
+            0,
+            4,
+            2.5
+          ]
+        },
+        "west": {
+          "rotation": 270,
+          "texture": "#flower",
+          "uv": [
+            0,
+            0,
+            4,
+            2.5
+          ]
+        }
+      },
+      "from": [
+        7,
+        0,
+        -0.25
+      ],
+      "name": "stem",
+      "rotation": {
+        "angle": -45,
+        "axis": "y",
+        "origin": [
+          7,
+          0,
+          2
+        ],
+        "rescale": true
+      },
+      "shade": false,
+      "to": [
+        7,
+        8,
+        4.25
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "rotation": 270,
+          "texture": "#flower",
+          "uv": [
+            0,
+            0,
+            4,
+            2.5
+          ]
+        },
+        "south": {
+          "rotation": 270,
+          "texture": "#flower",
+          "uv": [
+            0,
+            0,
+            4,
+            2.5
+          ]
+        }
+      },
+      "from": [
+        4.75,
+        0,
+        2
+      ],
+      "name": "stem",
+      "rotation": {
+        "angle": -45,
+        "axis": "y",
+        "origin": [
+          7,
+          0,
+          2
+        ],
+        "rescale": true
+      },
+      "shade": false,
+      "to": [
+        9.25,
+        8,
+        2
+      ]
+    }
+  ],
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "flower": "cobblemon:block/flowers/pomohana",
+    "particle": "cobblemon:block/flowers/pomohana_particle"
+  }
+}

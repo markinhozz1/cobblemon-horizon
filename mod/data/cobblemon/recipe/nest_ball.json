@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:green_apricorn",
+    "c": "minecraft:iron_ingot",
+    "l": "cobblemon:yellow_apricorn",
+    "r": "cobblemon:yellow_apricorn",
+    "t": "cobblemon:green_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:nest_ball",
+    "count": 4
+  }
+}

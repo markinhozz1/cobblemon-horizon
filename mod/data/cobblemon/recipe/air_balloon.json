@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " WW",
+    " PW",
+    "S  "
+  ],
+  "key": {
+    "P": "minecraft:phantom_membrane",
+    "S": "minecraft:string",
+    "W": "#minecraft:wool"
+  },
+  "result": {
+    "id": "cobblemon:air_balloon",
+    "count": 1
+  }
+}

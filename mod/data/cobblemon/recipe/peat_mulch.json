@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:moss_block",
+    "cobblemon:mulch_base"
+  ],
+  "result": {
+    "id": "cobblemon:peat_mulch",
+    "count": 1
+  }
+}

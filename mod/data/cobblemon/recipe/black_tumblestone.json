@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cobblemon:black_tumblestone_block"
+  ],
+  "result": {
+    "id": "cobblemon:black_tumblestone",
+    "count": 4
+  }
+}

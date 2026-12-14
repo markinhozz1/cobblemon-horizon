@@ -1,0 +1,84 @@
+{
+  "ambientocclusion": false,
+  "elements": [
+    {
+      "faces": {
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            8,
+            14
+          ]
+        },
+        "south": {
+          "cullface": "south",
+          "texture": "#texture",
+          "uv": [
+            8,
+            0,
+            16,
+            14
+          ]
+        }
+      },
+      "from": [
+        6,
+        4,
+        15.975
+      ],
+      "to": [
+        10,
+        11,
+        15.975
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            8,
+            14
+          ]
+        },
+        "south": {
+          "cullface": "south",
+          "texture": "#texture",
+          "uv": [
+            8,
+            0,
+            16,
+            14
+          ]
+        }
+      },
+      "from": [
+        10,
+        1,
+        15.975
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "z",
+        "origin": [
+          12,
+          8,
+          16
+        ]
+      },
+      "to": [
+        14,
+        8,
+        15.975
+      ]
+    }
+  ],
+  "textures": {
+    "particle": "cobblemon:block/decorative/cleanse_tag",
+    "texture": "cobblemon:block/decorative/cleanse_tag"
+  }
+}

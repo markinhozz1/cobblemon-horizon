@@ -1,0 +1,168 @@
+{
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "texture": "#0",
+          "uv": [
+            11,
+            0,
+            8,
+            5
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            5,
+            5,
+            7
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            5,
+            5,
+            8,
+            7
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            13,
+            5,
+            16,
+            7
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            8,
+            5,
+            5,
+            0
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            8,
+            5,
+            13,
+            7
+          ]
+        }
+      },
+      "from": [
+        12,
+        0,
+        7
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          12,
+          0,
+          7
+        ]
+      },
+      "to": [
+        15,
+        2,
+        12
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#0",
+          "uv": [
+            15,
+            2,
+            12,
+            4
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            15,
+            2,
+            12,
+            0
+          ]
+        }
+      },
+      "from": [
+        9,
+        0.875,
+        9.5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          12,
+          0.875,
+          11.5
+        ]
+      },
+      "to": [
+        12,
+        0.875,
+        11.5
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#0",
+          "uv": [
+            4,
+            2,
+            0,
+            4
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            4,
+            2,
+            0,
+            0
+          ]
+        }
+      },
+      "from": [
+        8,
+        1.125,
+        9.5
+      ],
+      "rotation": {
+        "angle": -45,
+        "axis": "y",
+        "origin": [
+          12,
+          1.125,
+          11.5
+        ]
+      },
+      "to": [
+        12,
+        1.125,
+        11.5
+      ]
+    }
+  ],
+  "textures": {
+    "0": "cobblemon:block/decorative/scope_lens",
+    "particle": "cobblemon:item/held_items/scope_lens"
+  }
+}

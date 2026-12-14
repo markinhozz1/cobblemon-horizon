@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": {
+      "model": "cobblemon:block/revival_herb_stage_0",
+      "uvlock": true
+    }
+  }
+}

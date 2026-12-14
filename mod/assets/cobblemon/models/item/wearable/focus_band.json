@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:item/wearable/template_band",
+  "textures": {
+    "particle": "cobblemon:item/wearable/focus_band",
+    "texture": "cobblemon:item/wearable/focus_band"
+  }
+}

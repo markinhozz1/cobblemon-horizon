@@ -1,0 +1,197 @@
+{
+  "elements": [
+    {
+      "faces": {
+        "east": {
+          "texture": "#apricorn",
+          "uv": [
+            10,
+            8,
+            13,
+            11
+          ]
+        },
+        "west": {
+          "texture": "#apricorn",
+          "uv": [
+            13,
+            8,
+            16,
+            11
+          ]
+        }
+      },
+      "from": [
+        8,
+        11,
+        13
+      ],
+      "name": "stem1",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          0,
+          8
+        ]
+      },
+      "to": [
+        8,
+        14,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#apricorn",
+          "uv": [
+            0,
+            11,
+            3,
+            12
+          ]
+        },
+        "north": {
+          "texture": "#apricorn",
+          "uv": [
+            3,
+            11,
+            6,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#apricorn",
+          "uv": [
+            9,
+            11,
+            12,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#apricorn",
+          "uv": [
+            6,
+            11,
+            3,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#apricorn",
+          "uv": [
+            6,
+            11,
+            9,
+            12
+          ]
+        }
+      },
+      "from": [
+        6.5,
+        10,
+        12.5
+      ],
+      "name": "stem2",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          0,
+          8
+        ]
+      },
+      "to": [
+        9.5,
+        11,
+        15.5
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#apricorn",
+          "uv": [
+            12,
+            0,
+            8,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#apricorn",
+          "uv": [
+            0,
+            4,
+            4,
+            8
+          ]
+        },
+        "north": {
+          "texture": "#apricorn",
+          "uv": [
+            4,
+            4,
+            8,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#apricorn",
+          "uv": [
+            12,
+            4,
+            16,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#apricorn",
+          "uv": [
+            8,
+            4,
+            4,
+            0
+          ]
+        },
+        "west": {
+          "texture": "#apricorn",
+          "uv": [
+            8,
+            4,
+            12,
+            8
+          ]
+        }
+      },
+      "from": [
+        6,
+        6.5,
+        12
+      ],
+      "name": "apricorn1",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          0,
+          8
+        ]
+      },
+      "to": [
+        10,
+        10.5,
+        16
+      ]
+    }
+  ],
+  "textures": {
+    "apricorn": "cobblemon:block/crops/apricorn_stage_1",
+    "particle": "#apricorn"
+  }
+}

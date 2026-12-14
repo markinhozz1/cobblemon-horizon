@@ -1,0 +1,117 @@
+{
+  "ambientocclusion": false,
+  "display": {
+    "firstperson_lefthand": {
+      "translation": [
+        0,
+        3,
+        0
+      ]
+    },
+    "firstperson_righthand": {
+      "translation": [
+        0,
+        3,
+        0
+      ]
+    },
+    "fixed": {
+      "translation": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "head": {
+      "rotation": [
+        10,
+        0,
+        0
+      ],
+      "scale": [
+        1.6,
+        1.6,
+        1.6
+      ],
+      "translation": [
+        0,
+        2.5,
+        -19.75
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        45,
+        45,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "translation": [
+        -3,
+        3,
+        -3
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        45,
+        45,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "translation": [
+        -3,
+        3,
+        -3
+      ]
+    }
+  },
+  "elements": [
+    {
+      "faces": {
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            8,
+            14
+          ]
+        },
+        "south": {
+          "cullface": "south",
+          "texture": "#texture",
+          "uv": [
+            8,
+            0,
+            16,
+            14
+          ]
+        }
+      },
+      "from": [
+        6,
+        4,
+        15.975
+      ],
+      "to": [
+        10,
+        11,
+        15.975
+      ]
+    }
+  ],
+  "gui_light": "front",
+  "textures": {
+    "particle": "cobblemon:block/decorative/cleanse_tag",
+    "texture": "cobblemon:block/decorative/cleanse_tag"
+  }
+}

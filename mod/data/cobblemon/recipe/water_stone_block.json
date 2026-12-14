@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "cobblemon:water_stone"
+  },
+  "result": {
+    "id": "cobblemon:water_stone_block",
+    "count": 1
+  }
+}

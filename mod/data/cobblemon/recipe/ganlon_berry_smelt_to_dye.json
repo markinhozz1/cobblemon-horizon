@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "cobblemon:ganlon_berry",
+  "result": {
+    "id": "minecraft:blue_dye",
+    "count": 1
+  },
+  "experience": 0.1,
+  "cookingtime": 200
+}

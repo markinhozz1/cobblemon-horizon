@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GTA",
+    "TET",
+    "ATG"
+  ],
+  "key": {
+    "A": "minecraft:golden_apple",
+    "E": "minecraft:ender_pearl",
+    "G": "minecraft:ghast_tear",
+    "T": "minecraft:tinted_glass"
+  },
+  "result": {
+    "id": "cobblemon:life_orb",
+    "count": 1
+  }
+}

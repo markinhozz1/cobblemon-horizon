@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:chest",
+    "cobblemon:apricorn_boat"
+  ],
+  "result": {
+    "id": "cobblemon:apricorn_chest_boat",
+    "count": 1
+  }
+}

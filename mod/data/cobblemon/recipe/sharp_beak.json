@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    " GB",
+    "B  "
+  ],
+  "key": {
+    "B": "minecraft:bone",
+    "G": "cobblemon:flying_gem"
+  },
+  "result": {
+    "id": "cobblemon:sharp_beak",
+    "count": 1
+  }
+}

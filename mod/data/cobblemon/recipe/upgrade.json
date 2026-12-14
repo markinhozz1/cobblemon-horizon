@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GRG",
+    "CAC"
+  ],
+  "key": {
+    "A": "cobblemon:blank_tm",
+    "C": "minecraft:copper_ingot",
+    "G": "minecraft:glass",
+    "R": "minecraft:redstone_lamp"
+  },
+  "result": {
+    "id": "cobblemon:upgrade",
+    "count": 1
+  }
+}

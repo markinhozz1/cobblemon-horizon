@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:feather",
+    "minecraft:feather",
+    "minecraft:feather",
+    "cobblemon:pink_mint_leaf"
+  ],
+  "result": {
+    "id": "cobblemon:clever_feather",
+    "count": 3
+  }
+}

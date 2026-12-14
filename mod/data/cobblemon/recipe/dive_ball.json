@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:blue_apricorn",
+    "c": "minecraft:iron_ingot",
+    "l": "cobblemon:blue_apricorn",
+    "r": "cobblemon:blue_apricorn",
+    "t": "cobblemon:white_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:dive_ball",
+    "count": 4
+  }
+}

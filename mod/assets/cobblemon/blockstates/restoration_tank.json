@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/restoration_tank_lower",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "cobblemon:block/restoration_tank_lower",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cobblemon:block/restoration_tank_lower"
+    },
+    "facing=west": {
+      "model": "cobblemon:block/restoration_tank_lower",
+      "y": 90
+    }
+  }
+}

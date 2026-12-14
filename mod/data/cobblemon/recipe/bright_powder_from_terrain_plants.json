@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": [
+    "cobblemon:voltaconia",
+    "cobblemon:verdroot",
+    "cobblemon:mistleaf",
+    "cobblemon:lucibell"
+  ],
+  "result": {
+    "id": "cobblemon:bright_powder",
+    "count": 1
+  },
+  "experience": 0.1,
+  "cookingtime": 200
+}

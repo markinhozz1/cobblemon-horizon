@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/bright_powder"
+    },
+    "facing=east": {
+      "model": "cobblemon:block/bright_powder",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cobblemon:block/bright_powder",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cobblemon:block/bright_powder",
+      "y": 270
+    }
+  }
+}

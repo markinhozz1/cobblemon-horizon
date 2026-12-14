@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "cobblemon:rock_gem"
+  },
+  "result": {
+    "id": "cobblemon:rock_gem_block",
+    "count": 1
+  }
+}

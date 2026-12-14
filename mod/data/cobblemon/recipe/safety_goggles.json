@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "S S",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:amethyst_shard",
+    "S": "minecraft:turtle_scute"
+  },
+  "result": {
+    "id": "cobblemon:safety_goggles",
+    "count": 1
+  }
+}

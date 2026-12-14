@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/fossil_analyzer",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "cobblemon:block/fossil_analyzer",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cobblemon:block/fossil_analyzer"
+    },
+    "facing=west": {
+      "model": "cobblemon:block/fossil_analyzer",
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/flame_orb_ceiling"
+    },
+    "facing=east": {
+      "model": "cobblemon:block/flame_orb_ceiling",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cobblemon:block/flame_orb_ceiling",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cobblemon:block/flame_orb_ceiling",
+      "y": 270
+    }
+  }
+}

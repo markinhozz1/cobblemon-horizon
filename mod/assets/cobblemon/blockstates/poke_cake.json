@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/poke_cake",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "cobblemon:block/poke_cake",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cobblemon:block/poke_cake"
+    },
+    "facing=west": {
+      "model": "cobblemon:block/poke_cake",
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "#W"
+  ],
+  "key": {
+    "#": "cobblemon:green_mint_leaf",
+    "W": "cobblemon:pink_mint_leaf"
+  },
+  "result": {
+    "id": "cobblemon:naive_mint",
+    "count": 1
+  }
+}

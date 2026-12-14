@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:block/dire_hit_1",
+  "textures": {
+    "particle": "cobblemon:block/decorative/guard_spec",
+    "texture": "cobblemon:block/decorative/guard_spec"
+  }
+}

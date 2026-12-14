@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "cobblemon:fire_gem"
+  },
+  "result": {
+    "id": "cobblemon:fire_gem_block",
+    "count": 1
+  }
+}

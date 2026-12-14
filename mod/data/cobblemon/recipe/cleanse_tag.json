@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bone_meal",
+    "minecraft:paper",
+    "minecraft:fermented_spider_eye"
+  ],
+  "result": {
+    "id": "cobblemon:cleanse_tag",
+    "count": 1
+  }
+}

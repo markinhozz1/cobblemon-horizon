@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:white_apricorn",
+    "c": "minecraft:copper_ingot",
+    "l": "cobblemon:sky_tumblestone",
+    "r": "cobblemon:sky_tumblestone",
+    "t": "cobblemon:blue_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:ancient_feather_ball",
+    "count": 4
+  }
+}

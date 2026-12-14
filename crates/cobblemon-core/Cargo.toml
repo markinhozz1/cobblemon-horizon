@@ -1,0 +1,9 @@
+[package]
+name = "cobblemon-core"
+version = "1.8.4"
+edition = "2024"
+publish = false
+description = "Core pure-Rust engine for the Cobblemon 1.8.4 Horizon port (1025 species, type chart, battle/capture/evolution math, campfire pot & brewing recipes, fossil revival)."
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }

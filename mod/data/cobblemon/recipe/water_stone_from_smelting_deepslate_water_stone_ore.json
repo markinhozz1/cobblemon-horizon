@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "cobblemon:deepslate_water_stone_ore",
+  "result": {
+    "id": "cobblemon:water_stone",
+    "count": 1
+  },
+  "experience": 0.2,
+  "cookingtime": 200
+}

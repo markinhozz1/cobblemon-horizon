@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DS",
+    "HD"
+  ],
+  "key": {
+    "D": "minecraft:dripstone_block",
+    "H": "cobblemon:hard_stone",
+    "S": [
+      "cobblemon:soft_sand",
+      "cobblemon:rock_gem",
+      "cobblemon:ground_gem"
+    ]
+  },
+  "result": {
+    "id": "cobblemon:smooth_rock",
+    "count": 1
+  }
+}

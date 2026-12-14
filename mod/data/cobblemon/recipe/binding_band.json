@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "SsS",
+    " S "
+  ],
+  "key": {
+    "S": "minecraft:string",
+    "s": "minecraft:slime_ball"
+  },
+  "result": {
+    "id": "cobblemon:binding_band",
+    "count": 1
+  }
+}

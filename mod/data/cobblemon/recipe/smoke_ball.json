@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ATM",
+    "TET",
+    "MTA"
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "E": "minecraft:ender_pearl",
+    "M": "minecraft:phantom_membrane",
+    "T": "minecraft:tinted_glass"
+  },
+  "result": {
+    "id": "cobblemon:smoke_ball",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GKG",
+    "#C#",
+    "GKG"
+  ],
+  "key": {
+    "#": "cobblemon:green_apricorn",
+    "C": "minecraft:chest",
+    "G": "minecraft:gold_ingot",
+    "K": "minecraft:dried_kelp"
+  },
+  "result": {
+    "id": "cobblemon:green_gilded_chest",
+    "count": 1
+  }
+}

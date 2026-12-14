@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "cobblemon:thunder_stone"
+  },
+  "result": {
+    "id": "cobblemon:thunder_stone_block",
+    "count": 1
+  }
+}

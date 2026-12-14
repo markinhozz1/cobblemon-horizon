@@ -1,0 +1,275 @@
+{
+  "display": {
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        -135,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "translation": [
+        0,
+        3.5,
+        0
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "translation": [
+        0,
+        3.5,
+        0
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        -6
+      ]
+    },
+    "ground": {
+      "scale": [
+        0.9875,
+        0.9875,
+        0.9875
+      ]
+    },
+    "gui": {
+      "rotation": [
+        30,
+        -135,
+        0
+      ],
+      "scale": [
+        0.625,
+        0.625,
+        0.625
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ]
+    },
+    "head": {
+      "translation": [
+        0,
+        14.5,
+        0
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ],
+      "translation": [
+        0,
+        2.5,
+        2
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ],
+      "translation": [
+        0,
+        2.5,
+        2
+      ]
+    }
+  },
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "texture": "#0",
+          "uv": [
+            12,
+            0,
+            6,
+            6
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            6,
+            7.5,
+            12,
+            9
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            0,
+            6,
+            6,
+            7.5
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            0,
+            7.5,
+            6,
+            9
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            6,
+            6,
+            0,
+            0
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            6,
+            6,
+            12,
+            7.5
+          ]
+        }
+      },
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          2,
+          0,
+          2
+        ]
+      },
+      "to": [
+        14,
+        3,
+        14
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "rotation": 270,
+          "texture": "#0",
+          "uv": [
+            12,
+            1,
+            13,
+            3
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            13,
+            3,
+            15,
+            4
+          ]
+        },
+        "south": {
+          "rotation": 180,
+          "texture": "#0",
+          "uv": [
+            13,
+            0,
+            15,
+            1
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            15,
+            3,
+            13,
+            1
+          ]
+        },
+        "west": {
+          "rotation": 90,
+          "texture": "#0",
+          "uv": [
+            15,
+            1,
+            16,
+            3
+          ]
+        }
+      },
+      "from": [
+        6,
+        3,
+        6
+      ],
+      "light_emission": 3,
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          2,
+          2
+        ]
+      },
+      "to": [
+        10,
+        5,
+        10
+      ]
+    }
+  ],
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "0": "cobblemon:block/decorative/eject_button",
+    "particle": "cobblemon:block/decorative/eject_button_particle"
+  }
+}

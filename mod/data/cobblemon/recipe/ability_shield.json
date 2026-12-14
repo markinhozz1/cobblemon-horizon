@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IDI",
+    "DSD",
+    " A "
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "D": "minecraft:diamond",
+    "I": "minecraft:iron_ingot",
+    "S": "minecraft:shield"
+  },
+  "result": {
+    "id": "cobblemon:ability_shield",
+    "count": 1
+  }
+}

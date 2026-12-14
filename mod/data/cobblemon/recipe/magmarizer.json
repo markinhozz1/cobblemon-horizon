@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CIC",
+    "IMI",
+    "CIC"
+  ],
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "I": "minecraft:iron_ingot",
+    "M": "minecraft:magma_block"
+  },
+  "result": {
+    "id": "cobblemon:magmarizer",
+    "count": 1
+  }
+}

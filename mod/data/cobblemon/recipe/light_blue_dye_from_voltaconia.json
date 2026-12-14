@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cobblemon:voltaconia"
+  ],
+  "result": {
+    "id": "minecraft:light_blue_dye",
+    "count": 2
+  }
+}

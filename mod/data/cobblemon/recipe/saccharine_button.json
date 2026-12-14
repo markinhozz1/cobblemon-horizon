@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cobblemon:saccharine_planks"
+  ],
+  "result": {
+    "id": "cobblemon:saccharine_button",
+    "count": 1
+  }
+}

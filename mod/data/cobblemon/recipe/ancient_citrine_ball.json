@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:yellow_apricorn",
+    "c": "minecraft:copper_ingot",
+    "l": "cobblemon:tumblestone",
+    "r": "cobblemon:tumblestone",
+    "t": "cobblemon:yellow_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:ancient_citrine_ball",
+    "count": 4
+  }
+}

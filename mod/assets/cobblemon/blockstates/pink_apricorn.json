@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/apricorn_stage_0",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "cobblemon:block/apricorn_stage_0",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cobblemon:block/apricorn_stage_0"
+    },
+    "facing=west": {
+      "model": "cobblemon:block/apricorn_stage_0",
+      "y": 90
+    }
+  }
+}

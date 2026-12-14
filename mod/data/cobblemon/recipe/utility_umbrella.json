@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WWW",
+    " I ",
+    " B "
+  ],
+  "key": {
+    "B": "minecraft:flint",
+    "I": "minecraft:iron_ingot",
+    "W": "#minecraft:wool"
+  },
+  "result": {
+    "id": "cobblemon:utility_umbrella",
+    "count": 1
+  }
+}

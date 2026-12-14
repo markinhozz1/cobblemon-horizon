@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GCG",
+    "CEC",
+    "GCG"
+  ],
+  "key": {
+    "C": "minecraft:clay_ball",
+    "E": "minecraft:ender_pearl",
+    "G": "minecraft:glow_ink_sac"
+  },
+  "result": {
+    "id": "cobblemon:light_clay",
+    "count": 1
+  }
+}

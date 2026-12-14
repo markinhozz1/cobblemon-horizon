@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    [
+      "cobblemon:apricorn_log",
+      "cobblemon:apricorn_wood",
+      "cobblemon:stripped_apricorn_log",
+      "cobblemon:stripped_apricorn_wood"
+    ]
+  ],
+  "result": {
+    "id": "cobblemon:apricorn_planks",
+    "count": 4
+  }
+}

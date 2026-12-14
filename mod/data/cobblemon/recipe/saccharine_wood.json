@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "cobblemon:saccharine_log"
+  },
+  "result": {
+    "id": "cobblemon:saccharine_wood",
+    "count": 3
+  }
+}

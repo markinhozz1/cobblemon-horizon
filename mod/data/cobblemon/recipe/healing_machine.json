@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "IRI",
+    "IDI"
+  ],
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "D": "minecraft:redstone",
+    "I": "minecraft:iron_ingot",
+    "R": "cobblemon:max_revive"
+  },
+  "result": {
+    "id": "cobblemon:healing_machine",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/healing_machine_active",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "cobblemon:block/healing_machine_active",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cobblemon:block/healing_machine_active"
+    },
+    "facing=west": {
+      "model": "cobblemon:block/healing_machine_active",
+      "y": 90
+    }
+  }
+}

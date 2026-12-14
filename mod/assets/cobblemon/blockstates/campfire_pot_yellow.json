@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cobblemon:block/campfire_pot_yellow",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "cobblemon:block/campfire_pot_yellow",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cobblemon:block/campfire_pot_yellow"
+    },
+    "facing=west": {
+      "model": "cobblemon:block/campfire_pot_yellow",
+      "y": 90
+    }
+  }
+}

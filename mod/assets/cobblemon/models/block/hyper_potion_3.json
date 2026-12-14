@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:block/potion_3",
+  "textures": {
+    "particle": "cobblemon:block/decorative/hyper_potion",
+    "texture": "cobblemon:block/decorative/hyper_potion"
+  }
+}

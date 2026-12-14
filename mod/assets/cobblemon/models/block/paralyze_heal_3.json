@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:block/full_heal_3",
+  "textures": {
+    "particle": "cobblemon:block/decorative/paralyze_heal",
+    "texture": "cobblemon:block/decorative/paralyze_heal"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:item_frame",
+    "cobblemon:bright_powder"
+  ],
+  "result": {
+    "id": "minecraft:glow_item_frame",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CGC",
+    "A A",
+    "CCC"
+  ],
+  "key": {
+    "A": "cobblemon:green_apricorn",
+    "C": "minecraft:copper_ingot",
+    "G": "minecraft:glass"
+  },
+  "result": {
+    "id": "cobblemon:campfire_pot_green",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:item/pokedex_red_model",
+  "textures": {
+    "all": "cobblemon:item/pokedexes/models/pokedex_white",
+    "screen": "cobblemon:item/pokedexes/models/pokedex_screen_scan"
+  }
+}

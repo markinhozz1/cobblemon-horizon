@@ -1,0 +1,7 @@
+{
+  "parent": "cobblemon:block/template_wall_plane",
+  "textures": {
+    "particle": "cobblemon:block/decorative/blunder_policy",
+    "texture": "cobblemon:block/decorative/blunder_policy"
+  }
+}

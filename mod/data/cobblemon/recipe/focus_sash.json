@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "D  ",
+    "LTL",
+    "  D"
+  ],
+  "key": {
+    "D": "minecraft:blaze_powder",
+    "L": "minecraft:leather",
+    "T": "minecraft:ghast_tear"
+  },
+  "result": {
+    "id": "cobblemon:focus_sash",
+    "count": 1
+  }
+}

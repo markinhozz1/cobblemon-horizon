@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "cobblemon:black_tumblestone"
+  },
+  "result": {
+    "id": "cobblemon:black_tumblestone_block",
+    "count": 1
+  }
+}

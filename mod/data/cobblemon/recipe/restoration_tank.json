@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "GRG",
+    "GCG"
+  ],
+  "key": {
+    "C": "minecraft:composter",
+    "G": "minecraft:glass",
+    "I": "minecraft:iron_ingot",
+    "R": "cobblemon:revive"
+  },
+  "result": {
+    "id": "cobblemon:restoration_tank",
+    "count": 1
+  }
+}

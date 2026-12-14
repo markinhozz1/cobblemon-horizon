@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:pink_apricorn",
+    "c": "minecraft:copper_ingot",
+    "l": "cobblemon:pink_apricorn",
+    "r": "cobblemon:pink_apricorn",
+    "t": "cobblemon:pink_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:roseate_ball",
+    "count": 4
+  }
+}

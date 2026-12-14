@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " WW",
+    "GHW",
+    "WG "
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "H": "minecraft:rabbit_hide",
+    "W": "#minecraft:wool"
+  },
+  "result": {
+    "id": "cobblemon:punching_glove",
+    "count": 1
+  }
+}

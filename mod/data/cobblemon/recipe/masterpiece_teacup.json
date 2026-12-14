@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CTC",
+    "QCQ"
+  ],
+  "key": {
+    "C": "minecraft:clay_ball",
+    "Q": "minecraft:quartz",
+    "T": "cobblemon:masterpiece_teacup"
+  },
+  "result": {
+    "id": "cobblemon:masterpiece_teacup",
+    "count": 2
+  }
+}

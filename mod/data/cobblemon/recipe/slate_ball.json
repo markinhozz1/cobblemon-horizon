@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "lcr",
+    " b "
+  ],
+  "key": {
+    "b": "cobblemon:black_apricorn",
+    "c": "minecraft:copper_ingot",
+    "l": "cobblemon:black_apricorn",
+    "r": "cobblemon:black_apricorn",
+    "t": "cobblemon:black_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:slate_ball",
+    "count": 4
+  }
+}
